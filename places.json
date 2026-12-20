@@ -1,33 +1,14 @@
 {
-  "_readme": {
-    "說明": "嘉義涼夏地圖 — 地點資料檔",
-    "更新方式": "直接在 features 陣列中新增/刪除/修改地點物件即可，不需要動 index.html",
-    "cat 分類對照": {
-      "culture": "文化場館（圖書館、美術館等）",
-      "cool": "涼適場所（環保局認定）",
-      "convenience": "便利商店（7-ELEVEN / 全家）"
-    },
-    "icon 建議": {
-      "culture": "📖 📚 🏛️ 🎨 🌲 🏠 📜",
-      "cool": "❄️",
-      "department": "🏢",
-      "convenience": "🏪"
-    },
-    "coordinates 格式": "[經度, 緯度]  ← 注意：先經度、再緯度（GeoJSON 標準）",
-    "hours 換行": "用 \\n 換行，例如：\"週二至週日 09:00－17:00\\n週一休館\""
-  },
-  "type": "FeatureCollection",
   "features": [
     {
-      "type": "Feature",
       "properties": {
-        "name": "嘉義文學館",
-        "address": "嘉義市忠孝路275號",
+        "status": "active",
         "hours": "週二至週日 09:00－17:00\n週一、國定假日、選舉日休館",
-        "cat": "culture",
-        "icon": "📖",
+        "address": "嘉義市忠孝路275號",
         "id": "loc-0001",
-        "status": "active"
+        "name": "嘉義文學館",
+        "icon": "📖",
+        "cat": "culture"
       },
       "geometry": {
         "type": "Point",
@@ -35,19 +16,20 @@
           120.4568235,
           23.48073029
         ]
-      }
+      },
+      "type": "Feature"
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "文化局圖書館",
-        "address": "嘉義市東區忠孝路275號",
-        "hours": "週二至週日開館\n週一、國定假日、選舉日休館",
-        "cat": "culture",
         "icon": "📚",
+        "cat": "culture",
         "id": "loc-0002",
+        "address": "嘉義市東區忠孝路275號",
+        "name": "文化局圖書館",
+        "hours": "週二至週日開館\n週一、國定假日、選舉日休館",
         "status": "active"
       },
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -57,91 +39,90 @@
       }
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "黃賓圖書館",
-        "address": "嘉義市延平街328號",
-        "hours": "開館時間待補充",
-        "cat": "culture",
-        "icon": "📚",
-        "id": "loc-0003",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.4491227,
           23.4770433
-        ]
+        ],
+        "type": "Point"
+      },
+      "type": "Feature",
+      "properties": {
+        "cat": "culture",
+        "address": "嘉義市延平街328號",
+        "icon": "📚",
+        "hours": "開館時間待補充",
+        "status": "active",
+        "name": "黃賓圖書館",
+        "id": "loc-0003"
       }
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "世賢圖書館",
-        "address": "嘉義市世賢路一段685號",
-        "hours": "開館時間待補充",
-        "cat": "culture",
-        "icon": "📚",
-        "id": "loc-0004",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.4304277,
           23.49032138
-        ]
-      }
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "hours": "開館時間待補充",
+        "name": "世賢圖書館",
+        "id": "loc-0004",
+        "icon": "📚",
+        "status": "active",
+        "address": "嘉義市世賢路一段685號",
+        "cat": "culture"
+      },
+      "type": "Feature"
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "嘉義市立博物館",
-        "address": "嘉義市忠孝路275-1號",
-        "hours": "週二至週日 09:00－17:00\n週一休館（其餘休館依公告）",
-        "cat": "culture",
-        "icon": "🏛️",
-        "id": "loc-0005",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.4521773,
           23.48737493
-        ]
-      }
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "icon": "🏛️",
+        "status": "active",
+        "id": "loc-0005",
+        "hours": "週二至週日 09:00－17:00\n週一休館（其餘休館依公告）",
+        "address": "嘉義市忠孝路275-1號",
+        "name": "嘉義市立博物館",
+        "cat": "culture"
+      },
+      "type": "Feature"
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "嘉義市立美術館",
-        "address": "嘉義市西區廣寧街101號",
-        "hours": "開館時間待補充",
-        "cat": "culture",
-        "icon": "🎨",
-        "id": "loc-0006",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.4422778,
           23.47721587
-        ]
+        ],
+        "type": "Point"
+      },
+      "type": "Feature",
+      "properties": {
+        "id": "loc-0006",
+        "cat": "culture",
+        "icon": "🎨",
+        "hours": "開館時間待補充",
+        "name": "嘉義市立美術館",
+        "status": "active",
+        "address": "嘉義市西區廣寧街101號"
       }
     },
     {
-      "type": "Feature",
       "properties": {
+        "id": "loc-0007",
         "name": "嘉義市實驗木場",
+        "status": "active",
+        "icon": "🌲",
         "address": "嘉義市東區維新路134巷24號",
         "hours": "開館時間待補充",
-        "cat": "culture",
-        "icon": "🌲",
-        "id": "loc-0007",
-        "status": "active"
+        "cat": "culture"
       },
       "geometry": {
         "type": "Point",
@@ -149,94 +130,94 @@
           120.4592139,
           23.48512728
         ]
-      }
+      },
+      "type": "Feature"
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "祥太文化館",
-        "address": "嘉義市大雅路二段285巷30號",
-        "hours": "週一至週五需預約參觀\n週日 09:30－12:00, 14:00－16:30\n週六休館",
-        "cat": "culture",
-        "icon": "🏠",
-        "id": "loc-0008",
-        "status": "active"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           120.4774186,
           23.47714972
         ]
-      }
+      },
+      "properties": {
+        "status": "active",
+        "hours": "週一至週五需預約參觀\n週日 09:30－12:00, 14:00－16:30\n週六休館",
+        "cat": "culture",
+        "address": "嘉義市大雅路二段285巷30號",
+        "name": "祥太文化館",
+        "icon": "🏠",
+        "id": "loc-0008"
+      },
+      "type": "Feature"
     },
     {
       "type": "Feature",
       "properties": {
-        "name": "愛木村",
-        "address": "嘉義市東區文化路909-3號",
-        "hours": "週一、週三至週日 09:00－17:30\n週二休館",
-        "cat": "culture",
         "icon": "🌲",
-        "id": "loc-0009",
-        "status": "active"
+        "hours": "週一、週三至週日 09:00－17:30\n週二休館",
+        "address": "嘉義市東區文化路909-3號",
+        "status": "active",
+        "cat": "culture",
+        "name": "愛木村",
+        "id": "loc-0009"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.4482261,
           23.50468293
-        ]
+        ],
+        "type": "Point"
       }
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "嘉義市史蹟資料館",
-        "address": "嘉義市東區公園街42號",
-        "hours": "週一至週日 10:00－18:00\n（每月公休另行公告）",
-        "cat": "culture",
         "icon": "📜",
         "id": "loc-0010",
+        "address": "嘉義市東區公園街42號",
+        "cat": "culture",
+        "hours": "週一至週日 10:00－18:00\n（每月公休另行公告）",
+        "name": "嘉義市史蹟資料館",
         "status": "active"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.4683127,
           23.48117084
-        ]
-      }
+        ],
+        "type": "Point"
+      },
+      "type": "Feature"
     },
     {
       "type": "Feature",
       "properties": {
+        "id": "loc-0011",
+        "status": "active",
         "name": "許世賢博士紀念館",
         "address": "嘉義市西區世賢路一段685號3樓",
-        "hours": "週二至週日 09:00－17:00\n週一休館",
-        "cat": "culture",
         "icon": "🏛️",
-        "id": "loc-0011",
-        "status": "active"
+        "hours": "週二至週日 09:00－17:00\n週一休館",
+        "cat": "culture"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.4297215,
           23.49000236
-        ]
+        ],
+        "type": "Point"
       }
     },
     {
-      "type": "Feature",
       "properties": {
         "name": "7-11 元福",
-        "address": "嘉義市東區王田里林森東路288號",
+        "status": "active",
         "hours": "06:00 ~ 23:59",
-        "cat": "convenience",
-        "icon": "🏪",
         "id": "loc-0012",
-        "status": "active"
+        "address": "嘉義市東區王田里林森東路288號",
+        "cat": "convenience",
+        "icon": "🏪"
       },
       "geometry": {
         "type": "Point",
@@ -244,57 +225,58 @@
           120.46362,
           23.488723
         ]
-      }
+      },
+      "type": "Feature"
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "7-11 台林",
-        "address": "嘉義市東區新生路723號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0013",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.45485,
           23.495612
-        ]
+        ],
+        "type": "Point"
+      },
+      "type": "Feature",
+      "properties": {
+        "icon": "🏪",
+        "address": "嘉義市東區新生路723號",
+        "id": "loc-0013",
+        "status": "active",
+        "cat": "convenience",
+        "name": "7-11 台林",
+        "hours": "24H"
       }
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "7-11 立宣",
-        "address": "嘉義市東區立仁路120號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0014",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.463572,
           23.464948
-        ]
+        ],
+        "type": "Point"
+      },
+      "type": "Feature",
+      "properties": {
+        "name": "7-11 立宣",
+        "hours": "24H",
+        "id": "loc-0014",
+        "cat": "convenience",
+        "status": "active",
+        "icon": "🏪",
+        "address": "嘉義市東區立仁路120號"
       }
     },
     {
-      "type": "Feature",
       "properties": {
         "name": "7-11 旭豐",
-        "address": "嘉義市東區溪興街107號109號1樓",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
         "id": "loc-0015",
-        "status": "active"
+        "status": "active",
+        "hours": "24H",
+        "address": "嘉義市東區溪興街107號109號1樓",
+        "icon": "🏪",
+        "cat": "convenience"
       },
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -306,51 +288,50 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "7-11 東嘉院",
-        "address": "嘉義市東區忠孝路642號(嘉義基督教醫院門診大樓內)",
-        "hours": "07:00 ~ 18:00\n（週六/日不營業）",
-        "cat": "convenience",
-        "icon": "🏪",
         "id": "loc-0016",
-        "status": "active"
+        "address": "嘉義市東區忠孝路642號(嘉義基督教醫院門診大樓內)",
+        "name": "7-11 東嘉院",
+        "hours": "07:00 ~ 18:00\n（週六/日不營業）",
+        "icon": "🏪",
+        "status": "active",
+        "cat": "convenience"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.4505237,
           23.5007375
-        ]
+        ],
+        "type": "Point"
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "name": "7-11 林森東",
         "address": "嘉義市東區林森東路315-1號",
-        "hours": "24H",
         "cat": "convenience",
-        "icon": "🏪",
+        "name": "7-11 林森東",
+        "status": "active",
         "id": "loc-0017",
-        "status": "active"
+        "hours": "24H",
+        "icon": "🏪"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.466983,
           23.490489
-        ]
+        ],
+        "type": "Point"
       }
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "7-11 軍暉",
+        "icon": "🏪",
+        "cat": "convenience",
+        "id": "loc-0018",
         "address": "嘉義市東區軍輝路60號1樓",
         "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0018",
-        "status": "active"
+        "status": "active",
+        "name": "7-11 軍暉"
       },
       "geometry": {
         "type": "Point",
@@ -358,75 +339,76 @@
           120.463725,
           23.455949
         ]
-      }
+      },
+      "type": "Feature"
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "7-11 砡安",
-        "address": "嘉義市東區頂庄里義教街556號",
-        "hours": "06:00 ~ 23:59",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0019",
-        "status": "active"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           120.457256,
           23.498512
         ]
-      }
+      },
+      "properties": {
+        "cat": "convenience",
+        "address": "嘉義市東區頂庄里義教街556號",
+        "icon": "🏪",
+        "name": "7-11 砡安",
+        "status": "active",
+        "id": "loc-0019",
+        "hours": "06:00 ~ 23:59"
+      },
+      "type": "Feature"
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "7-11 湖興",
-        "address": "嘉義市東區興安里24鄰興美六路368號1樓",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0020",
-        "status": "active"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           120.447953,
           23.458719
         ]
+      },
+      "type": "Feature",
+      "properties": {
+        "cat": "convenience",
+        "address": "嘉義市東區興安里24鄰興美六路368號1樓",
+        "status": "active",
+        "icon": "🏪",
+        "name": "7-11 湖興",
+        "id": "loc-0020",
+        "hours": "24H"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "7-11 雅玥",
-        "address": "嘉義市東區雅竹路21、23號",
-        "hours": "06:00 ~ 23:59",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0021",
-        "status": "active"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           120.47455,
           23.476412
         ]
+      },
+      "properties": {
+        "name": "7-11 雅玥",
+        "cat": "convenience",
+        "address": "嘉義市東區雅竹路21、23號",
+        "status": "active",
+        "hours": "06:00 ~ 23:59",
+        "id": "loc-0021",
+        "icon": "🏪"
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "name": "7-11 新大業",
-        "address": "嘉義市東區安寮里24鄰吳鳳南路194號",
+        "icon": "🏪",
         "hours": "24H",
         "cat": "convenience",
-        "icon": "🏪",
+        "status": "active",
         "id": "loc-0022",
-        "status": "active"
+        "name": "7-11 新大業",
+        "address": "嘉義市東區安寮里24鄰吳鳳南路194號"
       },
       "geometry": {
         "type": "Point",
@@ -438,33 +420,33 @@
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "7-11 新嘉家",
-        "address": "嘉義市東區宣信里和平路103號1樓",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0023",
-        "status": "active"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           120.4577807,
           23.4744514
         ]
+      },
+      "properties": {
+        "id": "loc-0023",
+        "icon": "🏪",
+        "hours": "24H",
+        "cat": "convenience",
+        "name": "7-11 新嘉家",
+        "status": "active",
+        "address": "嘉義市東區宣信里和平路103號1樓"
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "name": "7-11 新嘉院",
-        "address": "嘉義市東區忠孝路539號1樓(嘉義基督教醫院住院大樓內)",
+        "icon": "🏪",
         "hours": "24H",
         "cat": "convenience",
-        "icon": "🏪",
+        "status": "active",
         "id": "loc-0024",
-        "status": "active"
+        "address": "嘉義市東區忠孝路539號1樓(嘉義基督教醫院住院大樓內)",
+        "name": "7-11 新嘉院"
       },
       "geometry": {
         "type": "Point",
@@ -475,53 +457,52 @@
       }
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "7-11 新嘉商",
-        "address": "嘉義市東區民權路72號1樓",
-        "hours": "24H",
         "cat": "convenience",
+        "status": "active",
         "icon": "🏪",
+        "address": "嘉義市東區民權路72號1樓",
         "id": "loc-0025",
-        "status": "active"
+        "name": "7-11 新嘉商",
+        "hours": "24H"
       },
+      "type": "Feature",
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.460703,
           23.48397
-        ]
+        ],
+        "type": "Point"
       }
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "7-11 新嘉基",
-        "address": "嘉義市東區頂庄里忠孝路650號(嘉義基督教醫院門診大樓外)",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0026",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.4506557,
           23.5004975
-        ]
-      }
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "icon": "🏪",
+        "id": "loc-0026",
+        "cat": "convenience",
+        "name": "7-11 新嘉基",
+        "address": "嘉義市東區頂庄里忠孝路650號(嘉義基督教醫院門診大樓外)",
+        "hours": "24H",
+        "status": "active"
+      },
+      "type": "Feature"
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "7-11 嘉工",
-        "address": "嘉義市東區彌陀路240號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
         "id": "loc-0027",
-        "status": "active"
+        "address": "嘉義市東區彌陀路240號",
+        "name": "7-11 嘉工",
+        "icon": "🏪",
+        "hours": "24H",
+        "status": "active",
+        "cat": "convenience"
       },
       "geometry": {
         "type": "Point",
@@ -529,57 +510,58 @@
           120.463092,
           23.473678
         ]
-      }
+      },
+      "type": "Feature"
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "7-11 嘉文",
+        "status": "active",
         "address": "嘉義市東區盧厝里文雅街211號",
-        "hours": "06:00 ~ 23:59",
-        "cat": "convenience",
         "icon": "🏪",
+        "cat": "convenience",
         "id": "loc-0028",
-        "status": "active"
+        "hours": "06:00 ~ 23:59",
+        "name": "7-11 嘉文"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.483978,
           23.482635
-        ]
-      }
+        ],
+        "type": "Point"
+      },
+      "type": "Feature"
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "7-11 嘉和",
-        "address": "嘉義市東區中山路169號171號173號",
-        "hours": "06:00 ~ 23:59",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0029",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.455862,
           23.481663
-        ]
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": "loc-0029",
+        "icon": "🏪",
+        "cat": "convenience",
+        "address": "嘉義市東區中山路169號171號173號",
+        "name": "7-11 嘉和",
+        "status": "active",
+        "hours": "06:00 ~ 23:59"
       }
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "7-11 嘉府",
-        "address": "嘉義市東區民權路194號196號198號",
-        "hours": "24H",
+        "id": "loc-0030",
+        "status": "active",
         "cat": "convenience",
         "icon": "🏪",
-        "id": "loc-0030",
-        "status": "active"
+        "hours": "24H",
+        "name": "7-11 嘉府",
+        "address": "嘉義市東區民權路194號196號198號"
       },
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -591,12 +573,12 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "7-11 嘉林",
+        "cat": "convenience",
         "address": "嘉義市東區林森東路950號",
         "hours": "24H",
-        "cat": "convenience",
         "icon": "🏪",
         "id": "loc-0031",
+        "name": "7-11 嘉林",
         "status": "active"
       },
       "geometry": {
@@ -608,34 +590,33 @@
       }
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "7-11 嘉英",
-        "address": "嘉義市東區荖藤里忠孝北街206號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0032",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.442312,
           23.51627
-        ]
+        ],
+        "type": "Point"
+      },
+      "type": "Feature",
+      "properties": {
+        "icon": "🏪",
+        "hours": "24H",
+        "status": "active",
+        "cat": "convenience",
+        "id": "loc-0032",
+        "address": "嘉義市東區荖藤里忠孝北街206號",
+        "name": "7-11 嘉英"
       }
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "7-11 嘉雅",
-        "address": "嘉義市東區大雅路二段421號1樓",
-        "hours": "24H",
         "cat": "convenience",
         "icon": "🏪",
         "id": "loc-0033",
-        "status": "active"
+        "name": "7-11 嘉雅",
+        "address": "嘉義市東區大雅路二段421號1樓",
+        "status": "active",
+        "hours": "24H"
       },
       "geometry": {
         "type": "Point",
@@ -643,170 +624,171 @@
           120.473458,
           23.47749
         ]
-      }
+      },
+      "type": "Feature"
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "7-11 嘉義大",
-        "address": "嘉義市東區學府路300號1樓",
-        "hours": "07:00 ~ 23:00\n（週六/日不營業）",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0034",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.4835877,
           23.4642674
-        ]
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "icon": "🏪",
+        "id": "loc-0034",
+        "hours": "07:00 ~ 23:00\n（週六/日不營業）",
+        "name": "7-11 嘉義大",
+        "address": "嘉義市東區學府路300號1樓",
+        "cat": "convenience",
+        "status": "active"
       }
     },
     {
-      "type": "Feature",
       "properties": {
+        "id": "loc-0035",
         "name": "7-11 嘉潭",
         "address": "嘉義市東區學府路300號1樓",
         "hours": "07:00 ~ 23:00",
-        "cat": "convenience",
         "icon": "🏪",
-        "id": "loc-0035",
+        "cat": "convenience",
         "status": "active"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.4835877,
           23.4642674
-        ]
-      }
+        ],
+        "type": "Point"
+      },
+      "type": "Feature"
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "7-11 精城",
-        "address": "嘉義市東區圳頭里林森東路720號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0036",
-        "status": "active"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           120.477152,
           23.492306
         ]
-      }
+      },
+      "properties": {
+        "address": "嘉義市東區圳頭里林森東路720號",
+        "icon": "🏪",
+        "cat": "convenience",
+        "id": "loc-0036",
+        "status": "active",
+        "name": "7-11 精城",
+        "hours": "24H"
+      },
+      "type": "Feature"
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "7-11 鳳彥",
-        "address": "嘉義市東區北門里長榮街171號",
-        "hours": "06:00 ~ 23:59",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0037",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.452091,
           23.483681
-        ]
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cat": "convenience",
+        "hours": "06:00 ~ 23:59",
+        "name": "7-11 鳳彥",
+        "address": "嘉義市東區北門里長榮街171號",
+        "status": "active",
+        "id": "loc-0037",
+        "icon": "🏪"
       }
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "7-11 臻暉",
-        "address": "嘉義市東區民族路101號",
-        "hours": "24H",
         "cat": "convenience",
+        "address": "嘉義市東區民族路101號",
+        "status": "active",
         "icon": "🏪",
-        "id": "loc-0038",
-        "status": "active"
+        "hours": "24H",
+        "name": "7-11 臻暉",
+        "id": "loc-0038"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.458949,
           23.476693
-        ]
-      }
+        ],
+        "type": "Point"
+      },
+      "type": "Feature"
     },
     {
       "type": "Feature",
       "properties": {
-        "name": "7-11 彌陀",
         "address": "嘉義市東區芳安路1號1F",
-        "hours": "24H",
-        "cat": "convenience",
         "icon": "🏪",
+        "status": "active",
+        "cat": "convenience",
         "id": "loc-0039",
-        "status": "active"
+        "hours": "24H",
+        "name": "7-11 彌陀"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.4655137,
           23.4691014
-        ]
+        ],
+        "type": "Point"
       }
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "7-11 蘭潭",
-        "address": "嘉義市東區大雅路二段573號575號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0040",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.467898,
           23.477323
-        ]
-      }
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "7-11 蘭潭",
+        "id": "loc-0040",
+        "status": "active",
+        "cat": "convenience",
+        "address": "嘉義市東區大雅路二段573號575號",
+        "hours": "24H",
+        "icon": "🏪"
+      },
+      "type": "Feature"
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "7-11 體育場",
-        "address": "嘉義市東區體育路29號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0041",
-        "status": "active"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           120.460835,
           23.471843
         ]
+      },
+      "type": "Feature",
+      "properties": {
+        "icon": "🏪",
+        "cat": "convenience",
+        "id": "loc-0041",
+        "hours": "24H",
+        "address": "嘉義市東區體育路29號",
+        "status": "active",
+        "name": "7-11 體育場"
       }
     },
     {
       "type": "Feature",
       "properties": {
+        "id": "loc-0042",
+        "icon": "🏪",
+        "cat": "convenience",
+        "status": "active",
         "name": "7-11 八大",
         "address": "嘉義市西區保福里八德路237號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0042",
-        "status": "active"
+        "hours": "24H"
       },
       "geometry": {
         "type": "Point",
@@ -817,16 +799,16 @@
       }
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "7-11 大統",
+        "icon": "🏪",
+        "cat": "convenience",
+        "id": "loc-0043",
         "address": "嘉義市西區西平里博愛路二段696號1樓",
         "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0043",
-        "status": "active"
+        "status": "active",
+        "name": "7-11 大統"
       },
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -837,71 +819,71 @@
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "7-11 北社尾",
-        "address": "嘉義市西區北湖里北社尾路165號附1",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0044",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.4267866,
           23.4951815
-        ]
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cat": "convenience",
+        "hours": "24H",
+        "icon": "🏪",
+        "id": "loc-0044",
+        "address": "嘉義市西區北湖里北社尾路165號附1",
+        "name": "7-11 北社尾",
+        "status": "active"
       }
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "7-11 四圍",
-        "address": "嘉義市西區福安里竹圍路190號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0045",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.427234,
           23.486549
-        ]
-      }
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "icon": "🏪",
+        "address": "嘉義市西區福安里竹圍路190號",
+        "cat": "convenience",
+        "id": "loc-0045",
+        "hours": "24H",
+        "status": "active",
+        "name": "7-11 四圍"
+      },
+      "type": "Feature"
     },
     {
-      "type": "Feature",
       "properties": {
         "name": "7-11 光彩",
-        "address": "嘉義市西區民生北路182號184號1樓",
         "hours": "24H",
+        "address": "嘉義市西區民生北路182號184號1樓",
         "cat": "convenience",
         "icon": "🏪",
-        "id": "loc-0046",
-        "status": "active"
+        "status": "active",
+        "id": "loc-0046"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.446661,
           23.478293
-        ]
-      }
+        ],
+        "type": "Point"
+      },
+      "type": "Feature"
     },
     {
       "type": "Feature",
       "properties": {
-        "name": "7-11 回家",
-        "address": "嘉義市西區中山路518號及林森西路580號",
-        "hours": "06:00 ~ 23:00",
-        "cat": "convenience",
         "icon": "🏪",
+        "hours": "06:00 ~ 23:00",
         "id": "loc-0047",
-        "status": "active"
+        "address": "嘉義市西區中山路518號及林森西路580號",
+        "status": "active",
+        "name": "7-11 回家",
+        "cat": "convenience"
       },
       "geometry": {
         "type": "Point",
@@ -912,33 +894,33 @@
       }
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "7-11 安捷",
-        "address": "嘉義市西區保安里保安一路301.303號1樓",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0048",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.433315,
           23.492444
-        ]
+        ],
+        "type": "Point"
+      },
+      "type": "Feature",
+      "properties": {
+        "name": "7-11 安捷",
+        "status": "active",
+        "id": "loc-0048",
+        "hours": "24H",
+        "cat": "convenience",
+        "address": "嘉義市西區保安里保安一路301.303號1樓",
+        "icon": "🏪"
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "name": "7-11 秀泰",
-        "address": "嘉義市西區國華里文化路293號1樓及2樓",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
         "id": "loc-0049",
+        "icon": "🏪",
+        "address": "嘉義市西區國華里文化路293號1樓及2樓",
+        "cat": "convenience",
+        "name": "7-11 秀泰",
+        "hours": "24H",
         "status": "active"
       },
       "geometry": {
@@ -950,34 +932,34 @@
       }
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "7-11 保愛",
-        "address": "嘉義市西區新厝里捌鄰友愛路711號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0050",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.438774,
           23.49174
-        ]
+        ],
+        "type": "Point"
+      },
+      "type": "Feature",
+      "properties": {
+        "status": "active",
+        "address": "嘉義市西區新厝里捌鄰友愛路711號",
+        "id": "loc-0050",
+        "icon": "🏪",
+        "hours": "24H",
+        "cat": "convenience",
+        "name": "7-11 保愛"
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "name": "7-11 垂楊",
-        "address": "嘉義市西區垂楊里仁愛路315號",
-        "hours": "24H",
-        "cat": "convenience",
         "icon": "🏪",
+        "address": "嘉義市西區垂楊里仁愛路315號",
         "id": "loc-0051",
-        "status": "active"
+        "hours": "24H",
+        "name": "7-11 垂楊",
+        "status": "active",
+        "cat": "convenience"
       },
       "geometry": {
         "type": "Point",
@@ -988,129 +970,128 @@
       }
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "7-11 香湖",
-        "address": "嘉義市西區香湖里文化路8鄰700號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0052",
-        "status": "active"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           120.442706,
           23.497275
         ]
+      },
+      "type": "Feature",
+      "properties": {
+        "status": "active",
+        "name": "7-11 香湖",
+        "address": "嘉義市西區香湖里文化路8鄰700號",
+        "hours": "24H",
+        "cat": "convenience",
+        "id": "loc-0052",
+        "icon": "🏪"
       }
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "7-11 桃城",
-        "address": "嘉義市西區北興街456號",
-        "hours": "06:00 ~ 23:59",
         "cat": "convenience",
+        "address": "嘉義市西區北興街456號",
+        "status": "active",
         "icon": "🏪",
         "id": "loc-0053",
-        "status": "active"
+        "name": "7-11 桃城",
+        "hours": "06:00 ~ 23:59"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.433721,
           23.488242
-        ]
-      }
+        ],
+        "type": "Point"
+      },
+      "type": "Feature"
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "7-11 健康",
-        "address": "嘉義市西區健康九路580號",
-        "hours": "06:00 ~ 23:59",
         "cat": "convenience",
         "icon": "🏪",
         "id": "loc-0054",
+        "name": "7-11 健康",
+        "address": "嘉義市西區健康九路580號",
+        "hours": "06:00 ~ 23:59",
         "status": "active"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.436255,
           23.450982
-        ]
-      }
+        ],
+        "type": "Point"
+      },
+      "type": "Feature"
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "7-11 國華",
-        "address": "嘉義市西區國華里國華街283號1樓.2樓",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0055",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.448291,
           23.480679
-        ]
-      }
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "icon": "🏪",
+        "id": "loc-0055",
+        "hours": "24H",
+        "status": "active",
+        "name": "7-11 國華",
+        "address": "嘉義市西區國華里國華街283號1樓.2樓",
+        "cat": "convenience"
+      },
+      "type": "Feature"
     },
     {
       "type": "Feature",
       "properties": {
-        "name": "7-11 博元",
-        "address": "嘉義市西區博愛路二段572號",
-        "hours": "24H",
         "cat": "convenience",
         "icon": "🏪",
+        "hours": "24H",
+        "status": "active",
+        "name": "7-11 博元",
         "id": "loc-0056",
-        "status": "active"
+        "address": "嘉義市西區博愛路二段572號"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.430704,
           23.471691
-        ]
+        ],
+        "type": "Point"
       }
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "7-11 富砡",
-        "address": "嘉義市西區劉厝路221-1號、223號1樓",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0057",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.418461,
           23.464738
-        ]
-      }
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "address": "嘉義市西區劉厝路221-1號、223號1樓",
+        "status": "active",
+        "name": "7-11 富砡",
+        "hours": "24H",
+        "icon": "🏪",
+        "cat": "convenience",
+        "id": "loc-0057"
+      },
+      "type": "Feature"
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "7-11 湖子內",
+        "cat": "convenience",
         "address": "嘉義市西區湖內里南京路124號",
         "hours": "24H",
-        "cat": "convenience",
         "icon": "🏪",
-        "id": "loc-0058",
-        "status": "active"
+        "status": "active",
+        "name": "7-11 湖子內",
+        "id": "loc-0058"
       },
       "geometry": {
         "type": "Point",
@@ -1118,18 +1099,18 @@
           120.44074,
           23.456447
         ]
-      }
+      },
+      "type": "Feature"
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "7-11 湖康",
-        "address": "嘉義市西區湖內里湖子內路195號1樓",
-        "hours": "24H",
         "cat": "convenience",
+        "status": "active",
+        "hours": "24H",
         "icon": "🏪",
-        "id": "loc-0059",
-        "status": "active"
+        "address": "嘉義市西區湖內里湖子內路195號1樓",
+        "name": "7-11 湖康",
+        "id": "loc-0059"
       },
       "geometry": {
         "type": "Point",
@@ -1137,76 +1118,77 @@
           120.441944,
           23.451317
         ]
-      }
+      },
+      "type": "Feature"
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "7-11 圓環",
-        "address": "嘉義市西區北杏里文化路155之2號1樓",
-        "hours": "24H",
         "cat": "convenience",
+        "address": "嘉義市西區北杏里文化路155之2號1樓",
         "icon": "🏪",
+        "name": "7-11 圓環",
         "id": "loc-0060",
+        "hours": "24H",
         "status": "active"
       },
+      "type": "Feature",
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.449364,
           23.480378
-        ]
+        ],
+        "type": "Point"
       }
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "7-11 新車店",
-        "address": "嘉義市西區福民里南京路462號1樓、2樓",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0061",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.436177,
           23.465684
-        ]
+        ],
+        "type": "Point"
+      },
+      "type": "Feature",
+      "properties": {
+        "address": "嘉義市西區福民里南京路462號1樓、2樓",
+        "icon": "🏪",
+        "cat": "convenience",
+        "hours": "24H",
+        "id": "loc-0061",
+        "status": "active",
+        "name": "7-11 新車店"
       }
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "7-11 新港坪",
-        "address": "嘉義市西區玉山路203號",
-        "hours": "24H",
         "cat": "convenience",
         "icon": "🏪",
+        "name": "7-11 新港坪",
+        "address": "嘉義市西區玉山路203號",
         "id": "loc-0062",
+        "hours": "24H",
         "status": "active"
       },
+      "type": "Feature",
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.426106,
           23.471927
-        ]
+        ],
+        "type": "Point"
       }
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "7-11 新瑞鴻",
-        "address": "嘉義市西區文化里民族路456號458號1樓",
-        "hours": "24H",
         "cat": "convenience",
         "icon": "🏪",
         "id": "loc-0063",
+        "name": "7-11 新瑞鴻",
+        "address": "嘉義市西區文化里民族路456號458號1樓",
+        "hours": "24H",
         "status": "active"
       },
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -1216,34 +1198,34 @@
       }
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "7-11 新嘉友",
-        "address": "嘉義市西區福全里友愛路222.222-1號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0064",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.43411,
           23.481659
-        ]
+        ],
+        "type": "Point"
+      },
+      "type": "Feature",
+      "properties": {
+        "icon": "🏪",
+        "address": "嘉義市西區福全里友愛路222.222-1號",
+        "cat": "convenience",
+        "status": "active",
+        "id": "loc-0064",
+        "name": "7-11 新嘉友",
+        "hours": "24H"
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "name": "7-11 新嘉勝",
-        "address": "嘉義市西區博愛路一段419、421號及北興街148號150號152號",
-        "hours": "24H",
         "cat": "convenience",
+        "address": "嘉義市西區博愛路一段419、421號及北興街148號150號152號",
+        "status": "active",
         "icon": "🏪",
+        "hours": "24H",
         "id": "loc-0065",
-        "status": "active"
+        "name": "7-11 新嘉勝"
       },
       "geometry": {
         "type": "Point",
@@ -1254,168 +1236,168 @@
       }
     },
     {
-      "type": "Feature",
       "properties": {
+        "id": "loc-0066",
         "name": "7-11 新嘉醫",
-        "address": "嘉義市西區福全里北港路309號",
         "hours": "24H",
         "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0066",
-        "status": "active"
+        "address": "嘉義市西區福全里北港路309號",
+        "status": "active",
+        "icon": "🏪"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.428479,
           23.480787
-        ]
-      }
+        ],
+        "type": "Point"
+      },
+      "type": "Feature"
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "7-11 資砡",
-        "address": "嘉義市西區港坪里玉山路422號",
-        "hours": "24H",
+        "status": "active",
         "cat": "convenience",
-        "icon": "🏪",
+        "hours": "24H",
+        "name": "7-11 資砡",
         "id": "loc-0067",
-        "status": "active"
+        "address": "嘉義市西區港坪里玉山路422號",
+        "icon": "🏪"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.418522,
           23.47048
-        ]
-      }
+        ],
+        "type": "Point"
+      },
+      "type": "Feature"
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "7-11 鈺順",
-        "address": "嘉義市西區新榮路35巷20號1樓",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0068",
-        "status": "active"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           120.443659,
           23.469849
         ]
+      },
+      "properties": {
+        "icon": "🏪",
+        "cat": "convenience",
+        "id": "loc-0068",
+        "hours": "24H",
+        "address": "嘉義市西區新榮路35巷20號1樓",
+        "status": "active",
+        "name": "7-11 鈺順"
       }
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "7-11 嘉上",
-        "address": "嘉義市西區車店里上海路147號1樓",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0069",
-        "status": "active"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           120.432212,
           23.466016
         ]
+      },
+      "type": "Feature",
+      "properties": {
+        "status": "active",
+        "icon": "🏪",
+        "hours": "24H",
+        "address": "嘉義市西區車店里上海路147號1樓",
+        "cat": "convenience",
+        "name": "7-11 嘉上",
+        "id": "loc-0069"
       }
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "7-11 嘉北",
-        "address": "嘉義市西區保安里興達路331號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0070",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.437103,
           23.48658
-        ]
+        ],
+        "type": "Point"
+      },
+      "type": "Feature",
+      "properties": {
+        "status": "active",
+        "icon": "🏪",
+        "id": "loc-0070",
+        "hours": "24H",
+        "cat": "convenience",
+        "name": "7-11 嘉北",
+        "address": "嘉義市西區保安里興達路331號"
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "name": "7-11 嘉永",
-        "address": "嘉義市西區育英里民生南路129號131號1樓",
-        "hours": "24H",
+        "id": "loc-0071",
         "cat": "convenience",
         "icon": "🏪",
-        "id": "loc-0071",
-        "status": "active"
+        "name": "7-11 嘉永",
+        "address": "嘉義市西區育英里民生南路129號131號1樓",
+        "status": "active",
+        "hours": "24H"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.447292,
           23.470563
-        ]
+        ],
+        "type": "Point"
       }
     },
     {
-      "type": "Feature",
       "properties": {
         "name": "7-11 嘉西",
-        "address": "嘉義市西區大溪里北港路13鄰597號",
         "hours": "06:00 ~ 23:59",
-        "cat": "convenience",
-        "icon": "🏪",
         "id": "loc-0072",
-        "status": "active"
+        "address": "嘉義市西區大溪里北港路13鄰597號",
+        "cat": "convenience",
+        "status": "active",
+        "icon": "🏪"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.419195,
           23.48529
-        ]
-      }
+        ],
+        "type": "Point"
+      },
+      "type": "Feature"
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "7-11 嘉坪",
-        "address": "嘉義市西區大同路455號1樓",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0073",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.422995,
           23.476007
-        ]
-      }
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "icon": "🏪",
+        "id": "loc-0073",
+        "hours": "24H",
+        "address": "嘉義市西區大同路455號1樓",
+        "status": "active",
+        "cat": "convenience",
+        "name": "7-11 嘉坪"
+      },
+      "type": "Feature"
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "7-11 嘉城",
-        "address": "嘉義市西區新民路771.775.777號",
-        "hours": "24H",
-        "cat": "convenience",
         "icon": "🏪",
         "id": "loc-0074",
-        "status": "active"
+        "status": "active",
+        "hours": "24H",
+        "address": "嘉義市西區新民路771.775.777號",
+        "cat": "convenience",
+        "name": "7-11 嘉城"
       },
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -1426,129 +1408,129 @@
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "7-11 嘉洋",
-        "address": "嘉義市西區民生南路600號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0075",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.443488,
           23.457658
-        ]
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": "loc-0075",
+        "cat": "convenience",
+        "icon": "🏪",
+        "name": "7-11 嘉洋",
+        "address": "嘉義市西區民生南路600號",
+        "status": "active",
+        "hours": "24H"
       }
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "7-11 嘉高",
-        "address": "嘉義市西區北港路1062號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0076",
-        "status": "active"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           120.397724,
           23.492218
         ]
-      }
+      },
+      "properties": {
+        "id": "loc-0076",
+        "address": "嘉義市西區北港路1062號",
+        "cat": "convenience",
+        "icon": "🏪",
+        "name": "7-11 嘉高",
+        "status": "active",
+        "hours": "24H"
+      },
+      "type": "Feature"
     },
     {
       "type": "Feature",
       "properties": {
-        "name": "7-11 嘉華",
-        "address": "嘉義市西區仁愛路415號417號",
-        "hours": "24H",
-        "cat": "convenience",
         "icon": "🏪",
         "id": "loc-0077",
-        "status": "active"
+        "cat": "convenience",
+        "status": "active",
+        "name": "7-11 嘉華",
+        "address": "嘉義市西區仁愛路415號417號",
+        "hours": "24H"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.441892,
           23.477516
-        ]
+        ],
+        "type": "Point"
       }
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "7-11 嘉愛",
-        "address": "嘉義市西區仁愛路212號",
-        "hours": "24H",
+        "id": "loc-0078",
+        "status": "active",
         "cat": "convenience",
         "icon": "🏪",
-        "id": "loc-0078",
-        "status": "active"
+        "hours": "24H",
+        "name": "7-11 嘉愛",
+        "address": "嘉義市西區仁愛路212號"
       },
+      "type": "Feature",
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.443041,
           23.469264
-        ]
+        ],
+        "type": "Point"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "7-11 嘉義新榮",
-        "address": "嘉義市西區新榮路259號261號1樓2樓",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0079",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.444248,
           23.477356
-        ]
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": "loc-0079",
+        "icon": "🏪",
+        "cat": "convenience",
+        "status": "active",
+        "address": "嘉義市西區新榮路259號261號1樓2樓",
+        "name": "7-11 嘉義新榮",
+        "hours": "24H"
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "name": "7-11 嘉義榮醫",
         "address": "嘉義市西區世賢路二段600號1樓",
-        "hours": "07:00 ~ 21:30",
+        "name": "7-11 嘉義榮醫",
         "cat": "convenience",
-        "icon": "🏪",
+        "hours": "07:00 ~ 21:30",
         "id": "loc-0080",
+        "icon": "🏪",
         "status": "active"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.422978,
           23.467578
-        ]
+        ],
+        "type": "Point"
       }
     },
     {
-      "type": "Feature",
       "properties": {
         "name": "7-11 嘉達",
-        "address": "嘉義市西區保安里四維路18鄰302號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
         "id": "loc-0081",
-        "status": "active"
+        "cat": "convenience",
+        "hours": "24H",
+        "status": "active",
+        "icon": "🏪",
+        "address": "嘉義市西區保安里四維路18鄰302號"
       },
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -1558,16 +1540,16 @@
       }
     },
     {
-      "type": "Feature",
       "properties": {
+        "hours": "24H",
+        "id": "loc-0082",
         "name": "7-11 嘉榮",
         "address": "嘉義市西區自強街34、36號1樓",
-        "hours": "24H",
-        "cat": "convenience",
+        "status": "active",
         "icon": "🏪",
-        "id": "loc-0082",
-        "status": "active"
+        "cat": "convenience"
       },
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -1577,149 +1559,149 @@
       }
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "7-11 嘉賓",
         "address": "嘉義市西區新西里垂楊路611號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
+        "status": "active",
+        "name": "7-11 嘉賓",
         "id": "loc-0083",
-        "status": "active"
+        "cat": "convenience",
+        "hours": "24H",
+        "icon": "🏪"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.437858,
           23.472573
-        ]
-      }
+        ],
+        "type": "Point"
+      },
+      "type": "Feature"
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "7-11 嘉德",
-        "address": "嘉義市西區八德路73號",
         "hours": "24H",
+        "name": "7-11 嘉德",
         "cat": "convenience",
-        "icon": "🏪",
+        "status": "active",
         "id": "loc-0084",
-        "status": "active"
+        "address": "嘉義市西區八德路73號",
+        "icon": "🏪"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.430691,
           23.483731
-        ]
-      }
+        ],
+        "type": "Point"
+      },
+      "type": "Feature"
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "全家嘉義聖馬店",
-        "address": "嘉義市東區大雅路二段565號二樓商店街",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0085",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.467098,
           23.475644
-        ]
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "全家嘉義聖馬店",
+        "cat": "convenience",
+        "status": "active",
+        "hours": "24H",
+        "address": "嘉義市東區大雅路二段565號二樓商店街",
+        "id": "loc-0085",
+        "icon": "🏪"
       }
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "全家嘉義藍潭店",
         "address": "嘉義市東區大雅路二段557號",
-        "hours": "24H",
-        "cat": "convenience",
         "icon": "🏪",
         "id": "loc-0086",
+        "hours": "24H",
+        "cat": "convenience",
+        "name": "全家嘉義藍潭店",
         "status": "active"
       },
+      "type": "Feature",
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.469654,
           23.477494
-        ]
+        ],
+        "type": "Point"
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "name": "全家嘉義東雅店",
-        "address": "嘉義市東區文雅街41號",
-        "hours": "24H",
-        "cat": "convenience",
         "icon": "🏪",
         "id": "loc-0087",
+        "address": "嘉義市東區文雅街41號",
+        "cat": "convenience",
+        "name": "全家嘉義東雅店",
+        "hours": "24H",
         "status": "active"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.485973,
           23.483535
-        ]
+        ],
+        "type": "Point"
       }
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "全家嘉義台林店",
-        "address": "嘉義市東區頂庄里台林街260號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0088",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.455347,
           23.498381
-        ]
+        ],
+        "type": "Point"
+      },
+      "type": "Feature",
+      "properties": {
+        "address": "嘉義市東區頂庄里台林街260號",
+        "cat": "convenience",
+        "icon": "🏪",
+        "status": "active",
+        "name": "全家嘉義台林店",
+        "id": "loc-0088",
+        "hours": "24H"
       }
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "全家嘉義仁義店",
-        "address": "嘉義市東區台林街99號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0089",
-        "status": "active"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           120.453991,
           23.494295
         ]
+      },
+      "type": "Feature",
+      "properties": {
+        "id": "loc-0089",
+        "icon": "🏪",
+        "cat": "convenience",
+        "status": "active",
+        "name": "全家嘉義仁義店",
+        "address": "嘉義市東區台林街99號",
+        "hours": "24H"
       }
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "全家嘉義文青店",
-        "address": "嘉義市東區民族路442號（整棟全部）",
-        "hours": "24H",
         "cat": "convenience",
         "icon": "🏪",
         "id": "loc-0090",
-        "status": "active"
+        "name": "全家嘉義文青店",
+        "address": "嘉義市東區民族路442號（整棟全部）",
+        "status": "active",
+        "hours": "24H"
       },
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -1731,13 +1713,13 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "全家嘉義芳草店",
         "address": "嘉義市東區芳草里15鄰立仁路8號一樓",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
         "id": "loc-0091",
-        "status": "active"
+        "icon": "🏪",
+        "cat": "convenience",
+        "status": "active",
+        "name": "全家嘉義芳草店",
+        "hours": "24H"
       },
       "geometry": {
         "type": "Point",
@@ -1748,35 +1730,35 @@
       }
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "全家嘉義祥鳳店",
-        "address": "嘉義市東區吳鳳北路112號1F",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0092",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.453614,
           23.477186
-        ]
+        ],
+        "type": "Point"
+      },
+      "type": "Feature",
+      "properties": {
+        "address": "嘉義市東區吳鳳北路112號1F",
+        "icon": "🏪",
+        "status": "active",
+        "cat": "convenience",
+        "id": "loc-0092",
+        "hours": "24H",
+        "name": "全家嘉義祥鳳店"
       }
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "全家嘉義和平店",
-        "address": "嘉義市東區和平路150號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
         "id": "loc-0093",
-        "status": "active"
+        "address": "嘉義市東區和平路150號",
+        "icon": "🏪",
+        "cat": "convenience",
+        "name": "全家嘉義和平店",
+        "status": "active",
+        "hours": "24H"
       },
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -1786,54 +1768,54 @@
       }
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "全家嘉義新東義店",
-        "address": "嘉義市東區林森東路319巷61號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0094",
-        "status": "active"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           120.467873,
           23.490881
         ]
+      },
+      "type": "Feature",
+      "properties": {
+        "cat": "convenience",
+        "hours": "24H",
+        "icon": "🏪",
+        "id": "loc-0094",
+        "name": "全家嘉義新東義店",
+        "status": "active",
+        "address": "嘉義市東區林森東路319巷61號"
       }
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "全家嘉義保義店",
-        "address": "嘉義市東區保義路169號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0095",
-        "status": "active"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           120.452942,
           23.503709
         ]
-      }
+      },
+      "properties": {
+        "address": "嘉義市東區保義路169號",
+        "status": "active",
+        "id": "loc-0095",
+        "icon": "🏪",
+        "cat": "convenience",
+        "hours": "24H",
+        "name": "全家嘉義保義店"
+      },
+      "type": "Feature"
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "全家嘉義宣信店",
-        "address": "嘉義市東區宣信街248號",
-        "hours": "24H",
         "cat": "convenience",
-        "icon": "🏪",
+        "hours": "24H",
+        "name": "全家嘉義宣信店",
+        "status": "active",
         "id": "loc-0096",
-        "status": "active"
+        "address": "嘉義市東區宣信街248號",
+        "icon": "🏪"
       },
+      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -1845,69 +1827,68 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "全家嘉義博東店",
-        "address": "嘉義市東區博東路183號",
-        "hours": "24H",
-        "cat": "convenience",
         "icon": "🏪",
-        "id": "loc-0097",
-        "status": "active"
+        "status": "active",
+        "cat": "convenience",
+        "hours": "24H",
+        "address": "嘉義市東區博東路183號",
+        "name": "全家嘉義博東店",
+        "id": "loc-0097"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.45965,
           23.49071
-        ]
+        ],
+        "type": "Point"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "全家嘉義興安店",
-        "address": "嘉義市東區興安街199號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0098",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.450361,
           23.460827
-        ]
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "status": "active",
+        "name": "全家嘉義興安店",
+        "hours": "24H",
+        "cat": "convenience",
+        "address": "嘉義市東區興安街199號",
+        "id": "loc-0098",
+        "icon": "🏪"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "全家嘉義湖子內店",
-        "address": "嘉義市東區興安里興美六路150號壹樓",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0099",
-        "status": "active"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           120.45222863,
           23.45866442
         ]
+      },
+      "properties": {
+        "address": "嘉義市東區興安里興美六路150號壹樓",
+        "icon": "🏪",
+        "status": "active",
+        "id": "loc-0099",
+        "cat": "convenience",
+        "hours": "24H",
+        "name": "全家嘉義湖子內店"
       }
     },
     {
-      "type": "Feature",
       "properties": {
         "name": "全家嘉義日新店",
-        "address": "嘉義市東區彌陀路238巷69號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
         "id": "loc-0100",
+        "cat": "convenience",
+        "hours": "24H",
+        "address": "嘉義市東區彌陀路238巷69號",
+        "icon": "🏪",
         "status": "active"
       },
       "geometry": {
@@ -1916,37 +1897,37 @@
           120.46492,
           23.47432
         ]
-      }
+      },
+      "type": "Feature"
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "全家嘉義體育館店",
-        "address": "嘉義市東區新開里體育路73號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0101",
-        "status": "active"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           120.46151,
           23.473683
         ]
+      },
+      "type": "Feature",
+      "properties": {
+        "icon": "🏪",
+        "id": "loc-0101",
+        "status": "active",
+        "hours": "24H",
+        "address": "嘉義市東區新開里體育路73號",
+        "name": "全家嘉義體育館店",
+        "cat": "convenience"
       }
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "全家嘉義鑫德店",
-        "address": "嘉義市西區八德路287號",
+        "status": "active",
         "hours": "24H",
+        "name": "全家嘉義鑫德店",
         "cat": "convenience",
         "icon": "🏪",
         "id": "loc-0102",
-        "status": "active"
+        "address": "嘉義市西區八德路287號"
       },
       "geometry": {
         "type": "Point",
@@ -1954,56 +1935,57 @@
           120.429939,
           23.490663
         ]
-      }
+      },
+      "type": "Feature"
     },
     {
       "type": "Feature",
       "properties": {
+        "status": "active",
         "name": "全家嘉義上新店",
-        "address": "嘉義市西區上海路322號全部",
         "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
         "id": "loc-0103",
-        "status": "active"
+        "cat": "convenience",
+        "address": "嘉義市西區上海路322號全部",
+        "icon": "🏪"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.438345,
           23.4705
-        ]
+        ],
+        "type": "Point"
       }
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "全家嘉義車站店",
-        "address": "嘉義市西區中山路528號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0104",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.44121,
           23.47908
-        ]
-      }
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "icon": "🏪",
+        "address": "嘉義市西區中山路528號",
+        "id": "loc-0104",
+        "hours": "24H",
+        "name": "全家嘉義車站店",
+        "status": "active",
+        "cat": "convenience"
+      },
+      "type": "Feature"
     },
     {
       "type": "Feature",
       "properties": {
+        "cat": "convenience",
         "name": "全家嘉義德慶店",
         "address": "嘉義市西區中興路319之3號1樓",
+        "status": "active",
         "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
         "id": "loc-0105",
-        "status": "active"
+        "icon": "🏪"
       },
       "geometry": {
         "type": "Point",
@@ -2015,51 +1997,51 @@
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "全家嘉義鑫愛店",
-        "address": "嘉義市西區仁愛路508號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0106",
-        "status": "active"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           120.442173,
           23.476702
         ]
+      },
+      "properties": {
+        "icon": "🏪",
+        "status": "active",
+        "hours": "24H",
+        "id": "loc-0106",
+        "address": "嘉義市西區仁愛路508號",
+        "name": "全家嘉義鑫愛店",
+        "cat": "convenience"
       }
     },
     {
-      "type": "Feature",
       "properties": {
+        "icon": "🏪",
+        "id": "loc-0107",
+        "cat": "convenience",
         "name": "全家嘉義仁安店",
         "address": "嘉義市西區仁愛路175號1樓",
         "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0107",
         "status": "active"
       },
+      "type": "Feature",
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.442702,
           23.46986
-        ]
+        ],
+        "type": "Point"
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "name": "全家嘉義友和店",
+        "icon": "🏪",
         "address": "嘉義市西區友愛路200號",
+        "id": "loc-0108",
+        "name": "全家嘉義友和店",
         "hours": "24H",
         "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0108",
         "status": "active"
       },
       "geometry": {
@@ -2073,32 +2055,31 @@
     {
       "type": "Feature",
       "properties": {
+        "status": "active",
         "name": "全家嘉義北社尾店",
-        "address": "嘉義市西區北湖里13鄰北社尾路260號",
         "hours": "24H",
         "cat": "convenience",
-        "icon": "🏪",
         "id": "loc-0109",
-        "status": "active"
+        "icon": "🏪",
+        "address": "嘉義市西區北湖里13鄰北社尾路260號"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.42288970947266,
           23.493860244750977
-        ]
+        ],
+        "type": "Point"
       }
     },
     {
-      "type": "Feature",
       "properties": {
+        "hours": "24H",
+        "status": "active",
         "name": "全家嘉義光路店",
         "address": "嘉義市西區民生南路528號1樓",
-        "hours": "24H",
-        "cat": "convenience",
         "icon": "🏪",
-        "id": "loc-0110",
-        "status": "active"
+        "cat": "convenience",
+        "id": "loc-0110"
       },
       "geometry": {
         "type": "Point",
@@ -2106,18 +2087,19 @@
           120.443386,
           23.459367
         ]
-      }
+      },
+      "type": "Feature"
     },
     {
       "type": "Feature",
       "properties": {
-        "name": "全家嘉義湖瑞店",
-        "address": "嘉義市西區光路里民生南路589號",
         "hours": "24H",
+        "name": "全家嘉義湖瑞店",
+        "status": "active",
         "cat": "convenience",
-        "icon": "🏪",
         "id": "loc-0111",
-        "status": "active"
+        "icon": "🏪",
+        "address": "嘉義市西區光路里民生南路589號"
       },
       "geometry": {
         "type": "Point",
@@ -2128,186 +2110,186 @@
       }
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "全家嘉義憶富店",
-        "address": "嘉義市西區民權路396號1樓",
         "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
+        "address": "嘉義市西區民權路396號1樓",
+        "name": "全家嘉義憶富店",
         "id": "loc-0112",
-        "status": "active"
+        "status": "active",
+        "icon": "🏪",
+        "cat": "convenience"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.447965,
           23.482091
-        ]
-      }
+        ],
+        "type": "Point"
+      },
+      "type": "Feature"
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "全家嘉義大山店",
-        "address": "嘉義市西區劉厝里33鄰玉山路491號",
-        "hours": "24H",
-        "cat": "convenience",
+        "status": "active",
         "icon": "🏪",
         "id": "loc-0113",
-        "status": "active"
+        "cat": "convenience",
+        "hours": "24H",
+        "name": "全家嘉義大山店",
+        "address": "嘉義市西區劉厝里33鄰玉山路491號"
       },
+      "type": "Feature",
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.418087,
           23.470146
-        ]
+        ],
+        "type": "Point"
       }
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "全家嘉義竹圍店",
-        "address": "嘉義市西區竹圍路152號",
-        "hours": "24H",
-        "cat": "convenience",
         "icon": "🏪",
         "id": "loc-0114",
-        "status": "active"
+        "status": "active",
+        "hours": "24H",
+        "address": "嘉義市西區竹圍路152號",
+        "name": "全家嘉義竹圍店",
+        "cat": "convenience"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.429298,
           23.486667
-        ]
-      }
+        ],
+        "type": "Point"
+      },
+      "type": "Feature"
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "全家嘉義自強店",
-        "address": "嘉義市西區自強街86號、88號、90號、92號1樓",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0115",
-        "status": "active"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           120.421542,
           23.464975
         ]
-      }
+      },
+      "properties": {
+        "cat": "convenience",
+        "status": "active",
+        "icon": "🏪",
+        "hours": "24H",
+        "address": "嘉義市西區自強街86號、88號、90號、92號1樓",
+        "name": "全家嘉義自強店",
+        "id": "loc-0115"
+      },
+      "type": "Feature"
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "全家嘉義保安店",
-        "address": "嘉義市西區保安二路159號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0116",
-        "status": "active"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           120.438208,
           23.493491
         ]
+      },
+      "type": "Feature",
+      "properties": {
+        "cat": "convenience",
+        "address": "嘉義市西區保安二路159號",
+        "status": "active",
+        "name": "全家嘉義保安店",
+        "hours": "24H",
+        "id": "loc-0116",
+        "icon": "🏪"
       }
     },
     {
-      "type": "Feature",
       "properties": {
+        "cat": "convenience",
         "name": "全家嘉義漢口店",
         "address": "嘉義市西區南京路392號",
         "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
         "id": "loc-0117",
-        "status": "active"
+        "status": "active",
+        "icon": "🏪"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.436414,
           23.463727
-        ]
-      }
+        ],
+        "type": "Point"
+      },
+      "type": "Feature"
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "全家嘉義南京店",
-        "address": "嘉義市西區車店里南京路423號427號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0118",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.435915,
           23.465678
-        ]
+        ],
+        "type": "Point"
+      },
+      "type": "Feature",
+      "properties": {
+        "id": "loc-0118",
+        "cat": "convenience",
+        "icon": "🏪",
+        "name": "全家嘉義南京店",
+        "address": "嘉義市西區車店里南京路423號427號",
+        "hours": "24H",
+        "status": "active"
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "name": "全家嘉義國楊店",
-        "address": "嘉義市西區垂楊路434號",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
         "id": "loc-0119",
-        "status": "active"
+        "status": "active",
+        "address": "嘉義市西區垂楊路434號",
+        "icon": "🏪",
+        "cat": "convenience",
+        "hours": "24H",
+        "name": "全家嘉義國楊店"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.448951,
           23.473937
-        ]
+        ],
+        "type": "Point"
       }
     },
     {
       "type": "Feature",
       "properties": {
+        "id": "loc-0120",
         "name": "全家嘉義遠見店",
+        "icon": "🏪",
         "address": "嘉義市西區建國路116號1樓",
         "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0120",
-        "status": "active"
+        "status": "active",
+        "cat": "convenience"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.436216,
           23.485064
-        ]
+        ],
+        "type": "Point"
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "name": "全家嘉義向榮店",
-        "address": "嘉義市西區國華街519號1樓",
         "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
+        "name": "全家嘉義向榮店",
         "id": "loc-0121",
-        "status": "active"
+        "status": "active",
+        "icon": "🏪",
+        "address": "嘉義市西區國華街519號1樓",
+        "cat": "convenience"
       },
       "geometry": {
         "type": "Point",
@@ -2318,91 +2300,90 @@
       }
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "全家嘉義新榮店",
-        "address": "嘉義市西區新榮路337號之2　1樓",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0122",
-        "status": "active"
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.444006,
           23.479815
-        ]
+        ],
+        "type": "Point"
+      },
+      "type": "Feature",
+      "properties": {
+        "name": "全家嘉義新榮店",
+        "id": "loc-0122",
+        "icon": "🏪",
+        "hours": "24H",
+        "address": "嘉義市西區新榮路337號之2　1樓",
+        "status": "active",
+        "cat": "convenience"
       }
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "全家嘉義興雅店",
         "address": "嘉義市西區興雅路72號",
-        "hours": "24H",
         "cat": "convenience",
+        "status": "active",
         "icon": "🏪",
+        "name": "全家嘉義興雅店",
         "id": "loc-0123",
-        "status": "active"
+        "hours": "24H"
       },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.434033,
           23.483074
-        ]
-      }
+        ],
+        "type": "Point"
+      },
+      "type": "Feature"
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "全家嘉義龍興店",
-        "address": "嘉義市西區興達路166號附1",
-        "hours": "24H",
-        "cat": "convenience",
-        "icon": "🏪",
-        "id": "loc-0124",
-        "status": "active"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           120.441008,
           23.489054
         ]
+      },
+      "properties": {
+        "id": "loc-0124",
+        "hours": "24H",
+        "address": "嘉義市西區興達路166號附1",
+        "name": "全家嘉義龍興店",
+        "status": "active",
+        "icon": "🏪",
+        "cat": "convenience"
       }
     },
     {
       "type": "Feature",
-      "properties": {
-        "id": "loc-0125",
-        "name": "耐斯廣場購物中心",
-        "address": "嘉義市東區義教里忠孝路600號",
-        "hours": "11:00–22:00",
-        "cat": "department",
-        "icon": "🏢",
-        "status": "active",
-        "description": ""
-      },
       "geometry": {
-        "type": "Point",
         "coordinates": [
           120.452583,
           23.496588
-        ]
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": "loc-0125",
+        "status": "active",
+        "name": "耐斯廣場購物中心",
+        "address": "嘉義市東區義教里忠孝路600號",
+        "icon": "🏢",
+        "hours": "11:00–22:00",
+        "cat": "department",
+        "description": ""
       }
     },
     {
-      "type": "Feature",
       "properties": {
-        "name": "遠東百貨嘉義店",
-        "address": "嘉義市西區垂楊里垂楊路537號",
-        "hours": "11:00–21:30",
-        "cat": "department",
-        "icon": "🏢",
         "id": "loc-0126",
+        "address": "嘉義市西區垂楊里垂楊路537號",
+        "name": "遠東百貨嘉義店",
+        "hours": "11:00–21:30",
+        "icon": "🏢",
+        "cat": "department",
         "status": "active"
       },
       "geometry": {
@@ -2411,144 +2392,1965 @@
           120.441163,
           23.472725
         ]
-      }
+      },
+      "type": "Feature"
     },
     {
-      "type": "Feature",
-      "properties": {
-        "name": "新光三越嘉義垂楊店",
-        "address": "嘉義市西區永和里垂楊路726號",
-        "hours": "11:00–22:00",
-        "cat": "department",
-        "icon": "🏢",
-        "id": "loc-0127",
-        "status": "active"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           120.441091,
           23.473393
         ]
-      }
+      },
+      "properties": {
+        "hours": "11:00–22:00",
+        "status": "active",
+        "address": "嘉義市西區永和里垂楊路726號",
+        "name": "新光三越嘉義垂楊店",
+        "icon": "🏢",
+        "cat": "department",
+        "id": "loc-0127"
+      },
+      "type": "Feature"
     },
     {
       "type": "Feature",
-      "properties": {
-        "name": "秀泰生活嘉義店",
-        "address": "嘉義市西區湖邊里文化路299號",
-        "hours": "11:00–22:00",
-        "cat": "department",
-        "icon": "🏢",
-        "id": "loc-0128",
-        "status": "active"
-      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           120.447832,
           23.485427
         ]
+      },
+      "properties": {
+        "id": "loc-0128",
+        "name": "秀泰生活嘉義店",
+        "icon": "🏢",
+        "hours": "11:00–22:00",
+        "status": "active",
+        "cat": "department",
+        "address": "嘉義市西區湖邊里文化路299號"
       }
     },
-    {"type": "Feature", "properties": {"name": "永和里集會所", "address": "嘉義市西區康樂街259號", "hours": "週一至週五 08:00－12:00、13:30－17:30、18:00－22:00\n週六、週日及國定假日休館（依借用公告）", "cat": "cool", "icon": "❄️", "id": "loc-0129", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.440339, 23.474028]}},
-    {"type": "Feature", "properties": {"name": "湖內里集會所", "address": "嘉義市西區南京路47巷7號", "hours": "週一至週五 08:00－12:00、13:30－17:30、18:00－22:00\n週六、週日及國定假日休館（依借用公告）", "cat": "cool", "icon": "❄️", "id": "loc-0130", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.441771, 23.456182]}},
-    {"type": "Feature", "properties": {"name": "湖內里活動中心", "address": "嘉義市西區湖子內路172號", "hours": "週一至週五 08:00－12:00、13:30－17:30、18:00－22:00\n週六、週日及國定假日休館（依借用公告）", "cat": "cool", "icon": "❄️", "id": "loc-0131", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.441401, 23.451571]}},
-    {"type": "Feature", "properties": {"name": "興南里集會所", "address": "嘉義市東區崇文街76號", "hours": "週一至週五 08:00－12:00、13:30－17:30、18:00－22:00\n週六、週日及國定假日休館（依借用公告）", "cat": "cool", "icon": "❄️", "id": "loc-0132", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.454686, 23.472289]}},
-    {"type": "Feature", "properties": {"name": "王田里集會所", "address": "嘉義市東區育樂新村20號", "hours": "週一至週五 08:00－12:00、13:30－17:30、18:00－22:00\n週六、週日及國定假日休館（依借用公告）", "cat": "cool", "icon": "❄️", "id": "loc-0133", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.465284, 23.485407]}},
-    {"type": "Feature", "properties": {"name": "後庄、太平、圳頭里集會所", "address": "嘉義市東區林森東路364巷2號", "hours": "週一至週五 08:00－12:00、13:30－17:30、18:00－22:00\n週六、週日及國定假日休館（依借用公告）", "cat": "cool", "icon": "❄️", "id": "loc-0134", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.467131, 23.489566]}},
-    {"type": "Feature", "properties": {"name": "228 紀念公園", "address": "嘉義市東區大雅路與啟明路口", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0135", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.462411, 23.476334]}},
-    {"type": "Feature", "properties": {"name": "中庄公園", "address": "嘉義市東區忠孝路一帶（台一線省道西南側）", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0136", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.450035, 23.496171]}},
-    {"type": "Feature", "properties": {"name": "中正公園", "address": "嘉義市西區民權路與國華街口", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0137", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.448083, 23.480998]}},
-    {"type": "Feature", "properties": {"name": "仁愛兒童遊戲場", "address": "嘉義市西區仁愛路與垂楊路一帶（美源里）", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0138", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.443099, 23.467475]}},
-    {"type": "Feature", "properties": {"name": "光路公園", "address": "嘉義市西區民生南路與光路里一帶", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0139", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.441794, 23.459963]}},
-    {"type": "Feature", "properties": {"name": "劉厝 2 號公園", "address": "嘉義市西區劉厝路與大忠街口", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0140", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.417268, 23.463482]}},
-    {"type": "Feature", "properties": {"name": "劉厝 3 號公園", "address": "嘉義市西區大富路底東側", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0141", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.415992, 23.460991]}},
-    {"type": "Feature", "properties": {"name": "劉厝公園", "address": "嘉義市西區大富路與大和街口", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0142", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.415957, 23.467768]}},
-    {"type": "Feature", "properties": {"name": "北社尾公園", "address": "嘉義市西區北社尾路（北園國小南側）", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0143", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.425827, 23.493595]}},
-    {"type": "Feature", "properties": {"name": "北香湖公園", "address": "嘉義市西區文化路與博愛陸橋旁", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0144", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.447132, 23.492842]}},
-    {"type": "Feature", "properties": {"name": "南田公園", "address": "嘉義市東區吳鳳南路東側（南田路一帶）", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0145", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.456043, 23.47079]}},
-    {"type": "Feature", "properties": {"name": "南興公園", "address": "嘉義市東區南興路一帶（頂寮里、安寮里）", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0146", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.457249, 23.466027]}},
-    {"type": "Feature", "properties": {"name": "友忠公園", "address": "嘉義市西區北港路南側（友忠路一帶）", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0147", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.433105, 23.47709]}},
-    {"type": "Feature", "properties": {"name": "嘉義公園", "address": "嘉義市東區啟明路與民權路口", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0148", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.465231, 23.48333]}},
-    {"type": "Feature", "properties": {"name": "宣信公園", "address": "嘉義市東區宣信街與芳安路口", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0149", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.460041, 23.468639]}},
-    {"type": "Feature", "properties": {"name": "崇文公園", "address": "嘉義市東區崇文街與垂楊路一帶", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0150", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.452049, 23.471005]}},
-    {"type": "Feature", "properties": {"name": "後湖公園", "address": "嘉義市東區保義路一帶（後湖里）", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0151", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.4554989, 23.5023205]}},
-    {"type": "Feature", "properties": {"name": "文化公園", "address": "嘉義市東區文化路與垂楊路口", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0152", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.451004, 23.475017]}},
-    {"type": "Feature", "properties": {"name": "文昌公園", "address": "嘉義市東區民族路與和平路一帶", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0153", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.456106, 23.478411]}},
-    {"type": "Feature", "properties": {"name": "文雅公園", "address": "嘉義市東區文雅街200巷東側", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0154", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.48457, 23.482624]}},
-    {"type": "Feature", "properties": {"name": "東洋公園", "address": "嘉義市東區文雅街一帶（文雅里）", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0155", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.488611, 23.482707]}},
-    {"type": "Feature", "properties": {"name": "民生公園", "address": "嘉義市西區民生南路與興業西路口", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0156", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.446354, 23.46823]}},
-    {"type": "Feature", "properties": {"name": "湖內兒童公園", "address": "嘉義市西區南京路南側（湖內里）", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0157", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.441588, 23.455481]}},
-    {"type": "Feature", "properties": {"name": "番仔溝公園", "address": "嘉義市西區博愛路二段與信義路口", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0158", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.435213, 23.474728]}},
-    {"type": "Feature", "properties": {"name": "短竹公園", "address": "嘉義市東區光仁街南側（短竹里）", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0159", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.468079, 23.469487]}},
-    {"type": "Feature", "properties": {"name": "綠映水漾公園", "address": "嘉義市東區彌陀路一帶（嘉義市動物保護教育園區旁）", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0160", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.467032, 23.463935]}},
-    {"type": "Feature", "properties": {"name": "義昌公園", "address": "嘉義市西區延平街與民生北路以西", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0161", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.446025, 23.476892]}},
-    {"type": "Feature", "properties": {"name": "興嘉公園", "address": "嘉義市西區興業西路與南京路口", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0162", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.435501, 23.467873]}},
-    {"type": "Feature", "properties": {"name": "芳草公園", "address": "嘉義市東區彌陀路西側（芳草里）", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0163", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.465098, 23.466527]}},
-    {"type": "Feature", "properties": {"name": "西 228 國家紀念公園", "address": "嘉義市西區大福路以西（劉厝里）", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0164", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.413484, 23.466392]}},
-    {"type": "Feature", "properties": {"name": "都會森林公園", "address": "嘉義市東區小雅路一帶（鄰近嘉義植物園）", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0165", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.471294, 23.48414]}},
-    {"type": "Feature", "properties": {"name": "長榮公園", "address": "嘉義市東區林森東路與維新路口", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0166", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.457717, 23.4849]}},
-    {"type": "Feature", "properties": {"name": "頂庄公園", "address": "嘉義市東區義教街一帶（頂庄里）", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0167", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.457062, 23.49751]}},
-    {"type": "Feature", "properties": {"name": "中庄社區照顧關懷據點及巷弄長照站", "address": "嘉義市西區育人路一帶（中庄社區）", "hours": "週一至週五 08:30－11:30、13:30－16:30（依據點活動時段開放）", "cat": "cool", "icon": "❄️", "id": "loc-0168", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.4067394, 23.4749451]}},
-    {"type": "Feature", "properties": {"name": "何庄社區照顧關懷據點暨巷弄長照站", "address": "嘉義市西區育人路613號", "hours": "週一至週五 08:30－11:30、13:30－16:30（依據點活動時段開放）", "cat": "cool", "icon": "❄️", "id": "loc-0169", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.406611, 23.473843]}},
-    {"type": "Feature", "properties": {"name": "育英關懷據點及巷弄長照站", "address": "嘉義市西區國華街52號", "hours": "週一至週五 09:00－12:00、14:00－17:00、19:00－21:00", "cat": "cool", "icon": "❄️", "id": "loc-0170", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.449479, 23.471534]}},
-    {"type": "Feature", "properties": {"name": "安寮社區照顧關懷據點及巷弄長照站", "address": "嘉義市東區芳安路317號", "hours": "週一至週五 08:30－11:30、13:30－16:30（依據點活動時段開放）", "cat": "cool", "icon": "❄️", "id": "loc-0171", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.457078, 23.468064]}},
-    {"type": "Feature", "properties": {"name": "弘道老人福利基金會-嘉西據點", "address": "嘉義市西區友愛路241號", "hours": "週一至週五 08:00－17:00\n週六、週日休館", "cat": "cool", "icon": "❄️", "id": "loc-0172", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.4335153, 23.4844482]}},
-    {"type": "Feature", "properties": {"name": "全齡多元樂學發展協會-嘉醫站", "address": "嘉義市西區北港路312號2F（衛生福利部嘉義醫院2樓）", "hours": "週一至週五 08:30－11:30、13:30－16:30（依據點活動時段開放）", "cat": "cool", "icon": "❄️", "id": "loc-0173", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.4291117, 23.4821853]}},
-    {"type": "Feature", "properties": {"name": "全齡多元樂學發展協會-頂寮站", "address": "嘉義市東區立仁路235號（私立立仁高級中學內）", "hours": "週一至週五 08:30－11:30、13:30－16:30（依據點活動時段開放）", "cat": "cool", "icon": "❄️", "id": "loc-0174", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.4594743, 23.4636896]}},
-    {"type": "Feature", "properties": {"name": "中華聖母基金會-崇仁站", "address": "嘉義市東區紅毛埤217號", "hours": "週一至週五 08:30－16:30\n週六、週日休館", "cat": "cool", "icon": "❄️", "id": "loc-0175", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.482792, 23.478823]}},
-    {"type": "Feature", "properties": {"name": "龍山社區照顧關懷據點", "address": "嘉義市東區安和街60巷11之1號", "hours": "週一至週五 08:30－11:30、13:30－16:30（依據點活動時段開放）", "cat": "cool", "icon": "❄️", "id": "loc-0176", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.4584569, 23.4779483]}},
-    {"type": "Feature", "properties": {"name": "社團法人嘉義市東區精忠社區發展協會-社區照顧關懷據點暨巷弄長照站", "address": "嘉義市東區精忠一村1-6號", "hours": "週一至週五 08:30－11:30、13:30－16:30（依據點活動時段開放）", "cat": "cool", "icon": "❄️", "id": "loc-0177", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.477009, 23.49163]}},
-    {"type": "Feature", "properties": {"name": "嘉義市興仁社區照顧關懷據點", "address": "嘉義市東區軍輝路47號", "hours": "週一至週五 08:00－12:00、13:30－16:30", "cat": "cool", "icon": "❄️", "id": "loc-0178", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.463373, 23.455728]}},
-    {"type": "Feature", "properties": {"name": "劉厝社區照顧關懷據點暨巷弄長照站", "address": "嘉義市西區劉厝路131號", "hours": "週一至週五 08:30－11:30、13:30－16:30", "cat": "cool", "icon": "❄️", "id": "loc-0179", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.418134, 23.463498]}},
-    {"type": "Feature", "properties": {"name": "社團法人台灣社區關懷照護推廣協會", "address": "嘉義市西區垂楊路400號8樓之2", "hours": "週一至週五 08:30－17:00\n週六、週日休館", "cat": "cool", "icon": "❄️", "id": "loc-0180", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.4498588, 23.4747]}},
-    {"type": "Feature", "properties": {"name": "全齡多元樂學發展協會-保安站", "address": "嘉義市西區世賢路一段610號", "hours": "週一至週五 08:30－11:30、13:30－16:30（依據點活動時段開放）", "cat": "cool", "icon": "❄️", "id": "loc-0181", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.4301957, 23.4943528]}},
-    {"type": "Feature", "properties": {"name": "嘉義市東區興村社區發展協會", "address": "嘉義市東區興村里過溪113號", "hours": "週一至週五 08:30－11:30、13:30－16:30（依據點活動時段開放）", "cat": "cool", "icon": "❄️", "id": "loc-0182", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.4558339, 23.4531896]}},
-    {"type": "Feature", "properties": {"name": "社團法人嘉義市東區嘉南社區發展協會", "address": "嘉義市東區興業東路311號", "hours": "週一至週五 08:30－11:30、13:30－16:30（依據點活動時段開放）", "cat": "cool", "icon": "❄️", "id": "loc-0183", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.4560319, 23.4706516]}},
-    {"type": "Feature", "properties": {"name": "中央廣場", "address": "嘉義市東區文化路與民權路口", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0184", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.449886, 23.481502]}},
-    {"type": "Feature", "properties": {"name": "嘉義市文化中心", "address": "嘉義市東區忠孝路275號", "hours": "週二至週日 09:00－17:00\n週一、國定假日休館", "cat": "cool", "icon": "❄️", "id": "loc-0185", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.45258, 23.48735]}},
-    {"type": "Feature", "properties": {"name": "嘉義市政府文化局圖書館", "address": "嘉義市東區忠孝路275號", "hours": "週二至週六 09:00－20:00\n週日 09:00－17:00\n週一、國定假日及選舉日休館", "cat": "cool", "icon": "❄️", "id": "loc-0186", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.452594, 23.487275]}},
-    {"type": "Feature", "properties": {"name": "嘉義市立世賢圖書館", "address": "嘉義市西區世賢路一段685號", "hours": "週二至週六 09:00－20:00\n週日 09:00－17:00\n週一、國定假日及選舉日休館", "cat": "cool", "icon": "❄️", "id": "loc-0187", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.428575, 23.489958]}},
-    {"type": "Feature", "properties": {"name": "嘉義市立黃賓紀念圖書館", "address": "嘉義市西區延平街328號", "hours": "週二至週日 09:00－17:00\n週一、國定假日及選舉日休館", "cat": "cool", "icon": "❄️", "id": "loc-0188", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.447089, 23.476556]}},
-    {"type": "Feature", "properties": {"name": "嘉義市立美術館", "address": "嘉義市西區廣寧街101號", "hours": "週二至週日 09:00－17:00\n週一休館", "cat": "cool", "icon": "❄️", "id": "loc-0189", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.440737, 23.476792]}},
-    {"type": "Feature", "properties": {"name": "嘉義市立博物館", "address": "嘉義市東區忠孝路275-1號", "hours": "週二至週日 09:00－17:00\n週一休館", "cat": "cool", "icon": "❄️", "id": "loc-0190", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.45172, 23.487162]}},
-    {"type": "Feature", "properties": {"name": "嘉義文學館：東門町 1923", "address": "嘉義市東區公明路236號", "hours": "週二至週日 09:00－18:00\n週一、清明節、端午節、中秋節休館", "cat": "cool", "icon": "❄️", "id": "loc-0191", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.455472, 23.480267]}},
-    {"type": "Feature", "properties": {"name": "嘉義市東區區公所", "address": "嘉義市東區吳鳳北路184號", "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館", "cat": "cool", "icon": "❄️", "id": "loc-0192", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.45346, 23.478868]}},
-    {"type": "Feature", "properties": {"name": "嘉義市東區公園聯合里辦公處", "address": "嘉義市東區啟明路264號2樓", "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館", "cat": "cool", "icon": "❄️", "id": "loc-0193", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.463436, 23.483054]}},
-    {"type": "Feature", "properties": {"name": "嘉義市東區東南門、北門聯合里辦公處", "address": "嘉義市東區新生路304號", "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館", "cat": "cool", "icon": "❄️", "id": "loc-0194", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.460883, 23.485851]}},
-    {"type": "Feature", "properties": {"name": "嘉義市東區新南聯合里辦公處", "address": "嘉義市東區吳鳳南路75號", "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館", "cat": "cool", "icon": "❄️", "id": "loc-0195", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.454334, 23.471883]}},
-    {"type": "Feature", "properties": {"name": "嘉義市西區區公所", "address": "嘉義市西區錦州二街28號", "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館", "cat": "cool", "icon": "❄️", "id": "loc-0196", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.435553, 23.464359]}},
-    {"type": "Feature", "properties": {"name": "嘉義市西區八掌聯合里辦公處", "address": "嘉義市西區錦州二街28號2F", "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館", "cat": "cool", "icon": "❄️", "id": "loc-0197", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.435553, 23.464359]}},
-    {"type": "Feature", "properties": {"name": "嘉義市西區北鎮聯合里辦公處", "address": "嘉義市西區通化四街25號", "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館", "cat": "cool", "icon": "❄️", "id": "loc-0198", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.435985, 23.490745]}},
-    {"type": "Feature", "properties": {"name": "嘉義市西區長榮、北興鎮聯合里辦公處", "address": "嘉義市西區林森西路364號", "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館", "cat": "cool", "icon": "❄️", "id": "loc-0199", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.444633, 23.48269]}},
-    {"type": "Feature", "properties": {"name": "嘉義市西區竹園聯合里辦公處", "address": "嘉義市西區民族路933號", "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館", "cat": "cool", "icon": "❄️", "id": "loc-0200", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.437385, 23.474777]}},
-    {"type": "Feature", "properties": {"name": "嘉義市東區戶政事務所", "address": "嘉義市東區吳鳳北路184號", "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館", "cat": "cool", "icon": "❄️", "id": "loc-0201", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.453464, 23.47863]}},
-    {"type": "Feature", "properties": {"name": "嘉義市西區戶政事務所", "address": "嘉義市西區錦州二街28號", "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館", "cat": "cool", "icon": "❄️", "id": "loc-0202", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.435503, 23.46437]}},
-    {"type": "Feature", "properties": {"name": "大溪厝水環境教育園區", "address": "嘉義市西區大溪路一帶（何庄段1地號）", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0203", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.401164, 23.480203]}},
-    {"type": "Feature", "properties": {"name": "嘉義市國民運動中心", "address": "嘉義市東區彌陀路327巷15號", "hours": "週一至週日 06:00－22:00", "cat": "cool", "icon": "❄️", "id": "loc-0204", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.462748, 23.471815]}},
-    {"type": "Feature", "properties": {"name": "嘉義市西區全民運動館", "address": "嘉義市西區大福路230號", "hours": "週一至週日 06:00－22:00", "cat": "cool", "icon": "❄️", "id": "loc-0205", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.415359, 23.464376]}},
-    {"type": "Feature", "properties": {"name": "嘉義市婦女福利服務中心", "address": "嘉義市西區德安路6號", "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館", "cat": "cool", "icon": "❄️", "id": "loc-0206", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.433196, 23.484153]}},
-    {"type": "Feature", "properties": {"name": "嘉義市彩齡夢享館", "address": "嘉義市東區啟明路58號2樓", "hours": "週一、三、四、六 08:30－20:00\n週二、五 10:00－20:00\n週日休館", "cat": "cool", "icon": "❄️", "id": "loc-0207", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.462478, 23.47739]}},
-    {"type": "Feature", "properties": {"name": "嘉義市身心障礙福利服務中心", "address": "嘉義市西區錦州二街36號", "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館", "cat": "cool", "icon": "❄️", "id": "loc-0208", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.435248, 23.465035]}},
-    {"type": "Feature", "properties": {"name": "嘉義市長青綜合服務中心(長青園)", "address": "嘉義市東區公義路1號", "hours": "週一至週五 08:00－17:00\n週六、週日休館", "cat": "cool", "icon": "❄️", "id": "loc-0209", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.463748, 23.475699]}},
-    {"type": "Feature", "properties": {"name": "嘉義市橘世代生涯發展中心", "address": "嘉義市西區友愛路241號", "hours": "週一至週五 08:00－17:00\n週六、週日休館", "cat": "cool", "icon": "❄️", "id": "loc-0210", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.433417, 23.484379]}},
-    {"type": "Feature", "properties": {"name": "嘉義市身心障礙綜合園區(再耕園)", "address": "嘉義市西區玉康路160號", "hours": "週一至週日 08:00－22:00", "cat": "cool", "icon": "❄️", "id": "loc-0211", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.428078, 23.472156]}},
-    {"type": "Feature", "properties": {"name": "嘉義市新住民家庭服務中心", "address": "嘉義市西區德安路6號後棟4樓", "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館", "cat": "cool", "icon": "❄️", "id": "loc-0212", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.4329824, 23.4981303]}},
-    {"type": "Feature", "properties": {"name": "嘉義市東區社會、兒童福利服務中心", "address": "嘉義市東區興業東路555號", "hours": "週一至週日 08:30－12:00、13:30－17:30", "cat": "cool", "icon": "❄️", "id": "loc-0213", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.460716, 23.470194]}},
-    {"type": "Feature", "properties": {"name": "嘉義市西區社會福利服務中心", "address": "嘉義市西區忠義街158-1號", "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館", "cat": "cool", "icon": "❄️", "id": "loc-0214", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.447464, 23.481073]}},
-    {"type": "Feature", "properties": {"name": "嘉義市青少年福利服務中心", "address": "嘉義市東區體育路10號", "hours": "週二至週六 09:00－21:00\n週日 09:00－17:30\n週一休館", "cat": "cool", "icon": "❄️", "id": "loc-0215", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.461768, 23.474678]}},
-    {"type": "Feature", "properties": {"name": "嘉義市政府", "address": "嘉義市東區中山路199號", "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館", "cat": "cool", "icon": "❄️", "id": "loc-0216", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.453596, 23.48125]}},
-    {"type": "Feature", "properties": {"name": "嘉義市政府文化局", "address": "嘉義市東區忠孝路275號", "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館", "cat": "cool", "icon": "❄️", "id": "loc-0217", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.452337, 23.487285]}},
-    {"type": "Feature", "properties": {"name": "嘉義市政府衛生局", "address": "嘉義市西區德明路1號", "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館", "cat": "cool", "icon": "❄️", "id": "loc-0218", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.431072, 23.479976]}},
-    {"type": "Feature", "properties": {"name": "嘉義市政府環境保護局", "address": "嘉義市東區吳鳳北路184號5樓", "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館", "cat": "cool", "icon": "❄️", "id": "loc-0219", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.453525, 23.478708]}},
-    {"type": "Feature", "properties": {"name": "嘉義市政府財政稅務局", "address": "嘉義市東區中山路154號", "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館", "cat": "cool", "icon": "❄️", "id": "loc-0220", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.454208, 23.481732]}},
-    {"type": "Feature", "properties": {"name": "嘉義市地政事務所", "address": "嘉義市西區國華街245號8樓（西市場大樓8F）", "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館", "cat": "cool", "icon": "❄️", "id": "loc-0221", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.448097, 23.479239]}},
-    {"type": "Feature", "properties": {"name": "蘭潭風景區-三信亭", "address": "嘉義市東區蘭潭環潭道路", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0222", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.477192, 23.46864]}},
-    {"type": "Feature", "properties": {"name": "蘭潭風景區-姊妹亭", "address": "嘉義市東區蘭潭環潭道路", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0223", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.484804, 23.477655]}},
-    {"type": "Feature", "properties": {"name": "蘭潭風景區-根公園", "address": "嘉義市東區小雅路與蘭潭環潭道路一帶", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0224", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.4829068, 23.4698145]}},
-    {"type": "Feature", "properties": {"name": "頂庄自行車步道", "address": "嘉義市東區義教街與台林街一帶（頂庄里）", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0225", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.458577, 23.497026]}},
-    {"type": "Feature", "properties": {"name": "何庄 733 步道", "address": "嘉義市西區育人路733巷旁", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0226", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.405133, 23.472139]}},
-    {"type": "Feature", "properties": {"name": "嘉油鐵馬道", "address": "嘉義市西區世賢路四段至紅瓦里一帶", "hours": "24H", "cat": "cool", "icon": "❄️", "id": "loc-0227", "status": "active"}, "geometry": {"type": "Point", "coordinates": [120.447064, 23.461955]}}
-  ]
+    {
+      "properties": {
+        "icon": "❄️",
+        "hours": "週一至週五 08:00－12:00、13:30－17:30、18:00－22:00\n週六、週日及國定假日休館（依借用公告）",
+        "cat": "cool",
+        "status": "active",
+        "id": "loc-0129",
+        "address": "嘉義市西區康樂街259號",
+        "name": "永和里集會所"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.440339,
+          23.474028
+        ]
+      }
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.441771,
+          23.456182
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "status": "active",
+        "hours": "週一至週五 08:00－12:00、13:30－17:30、18:00－22:00\n週六、週日及國定假日休館（依借用公告）",
+        "cat": "cool",
+        "name": "湖內里集會所",
+        "address": "嘉義市西區南京路47巷7號",
+        "id": "loc-0130",
+        "icon": "❄️"
+      },
+      "type": "Feature"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.441401,
+          23.451571
+        ]
+      },
+      "properties": {
+        "status": "active",
+        "hours": "週一至週五 08:00－12:00、13:30－17:30、18:00－22:00\n週六、週日及國定假日休館（依借用公告）",
+        "address": "嘉義市西區湖子內路172號",
+        "name": "湖內里活動中心",
+        "icon": "❄️",
+        "cat": "cool",
+        "id": "loc-0131"
+      }
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.454686,
+          23.472289
+        ],
+        "type": "Point"
+      },
+      "type": "Feature",
+      "properties": {
+        "icon": "❄️",
+        "id": "loc-0132",
+        "status": "active",
+        "address": "嘉義市東區崇文街76號",
+        "hours": "週一至週五 08:00－12:00、13:30－17:30、18:00－22:00\n週六、週日及國定假日休館（依借用公告）",
+        "cat": "cool",
+        "name": "興南里集會所"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "icon": "❄️",
+        "hours": "週一至週五 08:00－12:00、13:30－17:30、18:00－22:00\n週六、週日及國定假日休館（依借用公告）",
+        "address": "嘉義市東區育樂新村20號",
+        "cat": "cool",
+        "status": "active",
+        "id": "loc-0133",
+        "name": "王田里集會所"
+      },
+      "geometry": {
+        "coordinates": [
+          120.465284,
+          23.485407
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.467131,
+          23.489566
+        ]
+      },
+      "properties": {
+        "cat": "cool",
+        "name": "後庄、太平、圳頭里集會所",
+        "address": "嘉義市東區林森東路364巷2號",
+        "hours": "週一至週五 08:00－12:00、13:30－17:30、18:00－22:00\n週六、週日及國定假日休館（依借用公告）",
+        "status": "active",
+        "id": "loc-0134",
+        "icon": "❄️"
+      },
+      "type": "Feature"
+    },
+    {
+      "properties": {
+        "status": "active",
+        "id": "loc-0135",
+        "icon": "❄️",
+        "hours": "24H",
+        "cat": "cool",
+        "name": "228 紀念公園",
+        "address": "嘉義市東區大雅路與啟明路口"
+      },
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          120.462411,
+          23.476334
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.450035,
+          23.496171
+        ]
+      },
+      "type": "Feature",
+      "properties": {
+        "hours": "24H",
+        "name": "中庄公園",
+        "status": "active",
+        "cat": "cool",
+        "icon": "❄️",
+        "address": "嘉義市東區忠孝路一帶（台一線省道西南側）",
+        "id": "loc-0136"
+      }
+    },
+    {
+      "properties": {
+        "id": "loc-0137",
+        "icon": "❄️",
+        "hours": "24H",
+        "address": "嘉義市西區民權路與國華街口",
+        "status": "active",
+        "cat": "cool",
+        "name": "中正公園"
+      },
+      "geometry": {
+        "coordinates": [
+          120.448083,
+          23.480998
+        ],
+        "type": "Point"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.443099,
+          23.467475
+        ]
+      },
+      "type": "Feature",
+      "properties": {
+        "cat": "cool",
+        "address": "嘉義市西區仁愛路與垂楊路一帶（美源里）",
+        "icon": "❄️",
+        "name": "仁愛兒童遊戲場",
+        "id": "loc-0138",
+        "hours": "24H",
+        "status": "active"
+      }
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.441794,
+          23.459963
+        ],
+        "type": "Point"
+      },
+      "type": "Feature",
+      "properties": {
+        "id": "loc-0139",
+        "status": "active",
+        "icon": "❄️",
+        "cat": "cool",
+        "hours": "24H",
+        "name": "光路公園",
+        "address": "嘉義市西區民生南路與光路里一帶"
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.417268,
+          23.463482
+        ]
+      },
+      "properties": {
+        "icon": "❄️",
+        "address": "嘉義市西區劉厝路與大忠街口",
+        "id": "loc-0140",
+        "status": "active",
+        "name": "劉厝 2 號公園",
+        "cat": "cool",
+        "hours": "24H"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.415992,
+          23.460991
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": "loc-0141",
+        "status": "active",
+        "address": "嘉義市西區大富路底東側",
+        "cat": "cool",
+        "icon": "❄️",
+        "hours": "24H",
+        "name": "劉厝 3 號公園"
+      },
+      "type": "Feature"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "icon": "❄️",
+        "id": "loc-0142",
+        "status": "active",
+        "address": "嘉義市西區大富路與大和街口",
+        "name": "劉厝公園",
+        "hours": "24H",
+        "cat": "cool"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.415957,
+          23.467768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          120.425827,
+          23.493595
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cat": "cool",
+        "status": "active",
+        "address": "嘉義市西區北社尾路（北園國小南側）",
+        "icon": "❄️",
+        "hours": "24H",
+        "id": "loc-0143",
+        "name": "北社尾公園"
+      }
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.447132,
+          23.492842
+        ],
+        "type": "Point"
+      },
+      "type": "Feature",
+      "properties": {
+        "cat": "cool",
+        "icon": "❄️",
+        "hours": "24H",
+        "id": "loc-0144",
+        "name": "北香湖公園",
+        "status": "active",
+        "address": "嘉義市西區文化路與博愛陸橋旁"
+      }
+    },
+    {
+      "properties": {
+        "address": "嘉義市東區吳鳳南路東側（南田路一帶）",
+        "icon": "❄️",
+        "status": "active",
+        "cat": "cool",
+        "id": "loc-0145",
+        "hours": "24H",
+        "name": "南田公園"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.456043,
+          23.47079
+        ]
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.457249,
+          23.466027
+        ]
+      },
+      "type": "Feature",
+      "properties": {
+        "icon": "❄️",
+        "hours": "24H",
+        "address": "嘉義市東區南興路一帶（頂寮里、安寮里）",
+        "cat": "cool",
+        "id": "loc-0146",
+        "status": "active",
+        "name": "南興公園"
+      }
+    },
+    {
+      "properties": {
+        "status": "active",
+        "name": "友忠公園",
+        "address": "嘉義市西區北港路南側（友忠路一帶）",
+        "hours": "24H",
+        "cat": "cool",
+        "id": "loc-0147",
+        "icon": "❄️"
+      },
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          120.433105,
+          23.47709
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.465231,
+          23.48333
+        ]
+      },
+      "type": "Feature",
+      "properties": {
+        "status": "active",
+        "icon": "❄️",
+        "id": "loc-0148",
+        "hours": "24H",
+        "address": "嘉義市東區啟明路與民權路口",
+        "cat": "cool",
+        "name": "嘉義公園"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.460041,
+          23.468639
+        ]
+      },
+      "properties": {
+        "status": "active",
+        "address": "嘉義市東區宣信街與芳安路口",
+        "name": "宣信公園",
+        "cat": "cool",
+        "hours": "24H",
+        "id": "loc-0149",
+        "icon": "❄️"
+      }
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.452049,
+          23.471005
+        ],
+        "type": "Point"
+      },
+      "type": "Feature",
+      "properties": {
+        "name": "崇文公園",
+        "hours": "24H",
+        "id": "loc-0150",
+        "cat": "cool",
+        "status": "active",
+        "icon": "❄️",
+        "address": "嘉義市東區崇文街與垂楊路一帶"
+      }
+    },
+    {
+      "properties": {
+        "cat": "cool",
+        "icon": "❄️",
+        "address": "嘉義市東區保義路一帶（後湖里）",
+        "id": "loc-0151",
+        "name": "後湖公園",
+        "status": "active",
+        "hours": "24H"
+      },
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          120.4554989,
+          23.5023205
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.451004,
+          23.475017
+        ]
+      },
+      "properties": {
+        "status": "active",
+        "id": "loc-0152",
+        "icon": "❄️",
+        "cat": "cool",
+        "hours": "24H",
+        "name": "文化公園",
+        "address": "嘉義市東區文化路與垂楊路口"
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.456106,
+          23.478411
+        ]
+      },
+      "type": "Feature",
+      "properties": {
+        "hours": "24H",
+        "name": "文昌公園",
+        "address": "嘉義市東區民族路與和平路一帶",
+        "cat": "cool",
+        "status": "active",
+        "id": "loc-0153",
+        "icon": "❄️"
+      }
+    },
+    {
+      "properties": {
+        "cat": "cool",
+        "name": "文雅公園",
+        "address": "嘉義市東區文雅街200巷東側",
+        "id": "loc-0154",
+        "hours": "24H",
+        "status": "active",
+        "icon": "❄️"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.48457,
+          23.482624
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "properties": {
+        "name": "東洋公園",
+        "id": "loc-0155",
+        "hours": "24H",
+        "cat": "cool",
+        "address": "嘉義市東區文雅街一帶（文雅里）",
+        "status": "active",
+        "icon": "❄️"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.488611,
+          23.482707
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address": "嘉義市西區民生南路與興業西路口",
+        "id": "loc-0156",
+        "name": "民生公園",
+        "status": "active",
+        "icon": "❄️",
+        "hours": "24H",
+        "cat": "cool"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.446354,
+          23.46823
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          120.441588,
+          23.455481
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "id": "loc-0157",
+        "icon": "❄️",
+        "cat": "cool",
+        "address": "嘉義市西區南京路南側（湖內里）",
+        "hours": "24H",
+        "name": "湖內兒童公園",
+        "status": "active"
+      }
+    },
+    {
+      "properties": {
+        "cat": "cool",
+        "icon": "❄️",
+        "name": "番仔溝公園",
+        "address": "嘉義市西區博愛路二段與信義路口",
+        "hours": "24H",
+        "id": "loc-0158",
+        "status": "active"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.435213,
+          23.474728
+        ]
+      }
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.468079,
+          23.469487
+        ],
+        "type": "Point"
+      },
+      "type": "Feature",
+      "properties": {
+        "name": "短竹公園",
+        "id": "loc-0159",
+        "hours": "24H",
+        "cat": "cool",
+        "address": "嘉義市東區光仁街南側（短竹里）",
+        "status": "active",
+        "icon": "❄️"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address": "嘉義市東區彌陀路一帶（嘉義市動物保護教育園區旁）",
+        "status": "active",
+        "id": "loc-0160",
+        "cat": "cool",
+        "icon": "❄️",
+        "hours": "24H",
+        "name": "綠映水漾公園"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.467032,
+          23.463935
+        ]
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.446025,
+          23.476892
+        ]
+      },
+      "properties": {
+        "icon": "❄️",
+        "id": "loc-0161",
+        "status": "active",
+        "address": "嘉義市西區延平街與民生北路以西",
+        "hours": "24H",
+        "name": "義昌公園",
+        "cat": "cool"
+      },
+      "type": "Feature"
+    },
+    {
+      "properties": {
+        "icon": "❄️",
+        "id": "loc-0162",
+        "address": "嘉義市西區興業西路與南京路口",
+        "hours": "24H",
+        "name": "興嘉公園",
+        "cat": "cool",
+        "status": "active"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.435501,
+          23.467873
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.465098,
+          23.466527
+        ],
+        "type": "Point"
+      },
+      "type": "Feature",
+      "properties": {
+        "cat": "cool",
+        "status": "active",
+        "address": "嘉義市東區彌陀路西側（芳草里）",
+        "name": "芳草公園",
+        "hours": "24H",
+        "id": "loc-0163",
+        "icon": "❄️"
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.413484,
+          23.466392
+        ]
+      },
+      "type": "Feature",
+      "properties": {
+        "address": "嘉義市西區大福路以西（劉厝里）",
+        "id": "loc-0164",
+        "cat": "cool",
+        "icon": "❄️",
+        "status": "active",
+        "name": "西 228 國家紀念公園",
+        "hours": "24H"
+      }
+    },
+    {
+      "properties": {
+        "cat": "cool",
+        "icon": "❄️",
+        "hours": "24H",
+        "status": "active",
+        "name": "都會森林公園",
+        "id": "loc-0165",
+        "address": "嘉義市東區小雅路一帶（鄰近嘉義植物園）"
+      },
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          120.471294,
+          23.48414
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "status": "active",
+        "name": "長榮公園",
+        "cat": "cool",
+        "hours": "24H",
+        "address": "嘉義市東區林森東路與維新路口",
+        "id": "loc-0166",
+        "icon": "❄️"
+      },
+      "geometry": {
+        "coordinates": [
+          120.457717,
+          23.4849
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "address": "嘉義市東區義教街一帶（頂庄里）",
+        "name": "頂庄公園",
+        "cat": "cool",
+        "hours": "24H",
+        "id": "loc-0167",
+        "icon": "❄️",
+        "status": "active"
+      },
+      "geometry": {
+        "coordinates": [
+          120.457062,
+          23.49751
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4067394,
+          23.4749451
+        ]
+      },
+      "properties": {
+        "address": "嘉義市西區育人路一帶（中庄社區）",
+        "name": "中庄社區照顧關懷據點及巷弄長照站",
+        "id": "loc-0168",
+        "hours": "週一至週五 08:30－11:30、13:30－16:30（依據點活動時段開放）",
+        "icon": "❄️",
+        "status": "active",
+        "cat": "cool"
+      },
+      "type": "Feature"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          120.406611,
+          23.473843
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cat": "cool",
+        "address": "嘉義市西區育人路613號",
+        "icon": "❄️",
+        "id": "loc-0169",
+        "name": "何庄社區照顧關懷據點暨巷弄長照站",
+        "hours": "週一至週五 08:30－11:30、13:30－16:30（依據點活動時段開放）",
+        "status": "active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.449479,
+          23.471534
+        ]
+      },
+      "properties": {
+        "icon": "❄️",
+        "id": "loc-0170",
+        "address": "嘉義市西區國華街52號",
+        "name": "育英關懷據點及巷弄長照站",
+        "hours": "週一至週五 09:00－12:00、14:00－17:00、19:00－21:00",
+        "status": "active",
+        "cat": "cool"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "status": "active",
+        "address": "嘉義市東區芳安路317號",
+        "icon": "❄️",
+        "hours": "週一至週五 08:30－11:30、13:30－16:30（依據點活動時段開放）",
+        "cat": "cool",
+        "id": "loc-0171",
+        "name": "安寮社區照顧關懷據點及巷弄長照站"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.457078,
+          23.468064
+        ]
+      }
+    },
+    {
+      "properties": {
+        "name": "弘道老人福利基金會-嘉西據點",
+        "address": "嘉義市西區友愛路241號",
+        "cat": "cool",
+        "id": "loc-0172",
+        "hours": "週一至週五 08:00－17:00\n週六、週日休館",
+        "icon": "❄️",
+        "status": "active"
+      },
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          120.4335153,
+          23.4844482
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.4291117,
+          23.4821853
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "icon": "❄️",
+        "status": "active",
+        "hours": "週一至週五 08:30－11:30、13:30－16:30（依據點活動時段開放）",
+        "id": "loc-0173",
+        "name": "全齡多元樂學發展協會-嘉醫站",
+        "address": "嘉義市西區北港路312號2F（衛生福利部嘉義醫院2樓）",
+        "cat": "cool"
+      },
+      "type": "Feature"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          120.4594743,
+          23.4636896
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "icon": "❄️",
+        "id": "loc-0174",
+        "status": "active",
+        "address": "嘉義市東區立仁路235號（私立立仁高級中學內）",
+        "cat": "cool",
+        "name": "全齡多元樂學發展協會-頂寮站",
+        "hours": "週一至週五 08:30－11:30、13:30－16:30（依據點活動時段開放）"
+      }
+    },
+    {
+      "properties": {
+        "id": "loc-0175",
+        "name": "中華聖母基金會-崇仁站",
+        "cat": "cool",
+        "address": "嘉義市東區紅毛埤217號",
+        "hours": "週一至週五 08:30－16:30\n週六、週日休館",
+        "status": "active",
+        "icon": "❄️"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.482792,
+          23.478823
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cat": "cool",
+        "name": "龍山社區照顧關懷據點",
+        "hours": "週一至週五 08:30－11:30、13:30－16:30（依據點活動時段開放）",
+        "address": "嘉義市東區安和街60巷11之1號",
+        "id": "loc-0176",
+        "status": "active",
+        "icon": "❄️"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4584569,
+          23.4779483
+        ]
+      }
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.477009,
+          23.49163
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cat": "cool",
+        "status": "active",
+        "icon": "❄️",
+        "address": "嘉義市東區精忠一村1-6號",
+        "id": "loc-0177",
+        "name": "社團法人嘉義市東區精忠社區發展協會-社區照顧關懷據點暨巷弄長照站",
+        "hours": "週一至週五 08:30－11:30、13:30－16:30（依據點活動時段開放）"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.463373,
+          23.455728
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "hours": "週一至週五 08:00－12:00、13:30－16:30",
+        "name": "嘉義市興仁社區照顧關懷據點",
+        "address": "嘉義市東區軍輝路47號",
+        "id": "loc-0178",
+        "status": "active",
+        "icon": "❄️",
+        "cat": "cool"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.418134,
+          23.463498
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "name": "劉厝社區照顧關懷據點暨巷弄長照站",
+        "id": "loc-0179",
+        "hours": "週一至週五 08:30－11:30、13:30－16:30",
+        "cat": "cool",
+        "status": "active",
+        "icon": "❄️",
+        "address": "嘉義市西區劉厝路131號"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4498588,
+          23.4747
+        ]
+      },
+      "type": "Feature",
+      "properties": {
+        "status": "active",
+        "name": "社團法人台灣社區關懷照護推廣協會",
+        "hours": "週一至週五 08:30－17:00\n週六、週日休館",
+        "id": "loc-0180",
+        "cat": "cool",
+        "address": "嘉義市西區垂楊路400號8樓之2",
+        "icon": "❄️"
+      }
+    },
+    {
+      "properties": {
+        "id": "loc-0181",
+        "status": "active",
+        "name": "全齡多元樂學發展協會-保安站",
+        "hours": "週一至週五 08:30－11:30、13:30－16:30（依據點活動時段開放）",
+        "icon": "❄️",
+        "address": "嘉義市西區世賢路一段610號",
+        "cat": "cool"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4301957,
+          23.4943528
+        ]
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4558339,
+          23.4531896
+        ]
+      },
+      "properties": {
+        "name": "嘉義市東區興村社區發展協會",
+        "cat": "cool",
+        "id": "loc-0182",
+        "hours": "週一至週五 08:30－11:30、13:30－16:30（依據點活動時段開放）",
+        "icon": "❄️",
+        "address": "嘉義市東區興村里過溪113號",
+        "status": "active"
+      },
+      "type": "Feature"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "hours": "週一至週五 08:30－11:30、13:30－16:30（依據點活動時段開放）",
+        "status": "active",
+        "address": "嘉義市東區興業東路311號",
+        "id": "loc-0183",
+        "name": "社團法人嘉義市東區嘉南社區發展協會",
+        "icon": "❄️",
+        "cat": "cool"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4560319,
+          23.4706516
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "icon": "❄️",
+        "id": "loc-0184",
+        "hours": "24H",
+        "status": "active",
+        "name": "中央廣場",
+        "cat": "cool",
+        "address": "嘉義市東區文化路與民權路口"
+      },
+      "geometry": {
+        "coordinates": [
+          120.449886,
+          23.481502
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          120.45258,
+          23.48735
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "hours": "週二至週日 09:00－17:00\n週一、國定假日休館",
+        "status": "active",
+        "id": "loc-0185",
+        "name": "嘉義市文化中心",
+        "icon": "❄️",
+        "address": "嘉義市東區忠孝路275號",
+        "cat": "cool"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.452594,
+          23.487275
+        ]
+      },
+      "properties": {
+        "cat": "cool",
+        "hours": "週二至週六 09:00－20:00\n週日 09:00－17:00\n週一、國定假日及選舉日休館",
+        "icon": "❄️",
+        "name": "嘉義市政府文化局圖書館",
+        "id": "loc-0186",
+        "status": "active",
+        "address": "嘉義市東區忠孝路275號"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "status": "active",
+        "hours": "週二至週六 09:00－20:00\n週日 09:00－17:00\n週一、國定假日及選舉日休館",
+        "cat": "cool",
+        "name": "嘉義市立世賢圖書館",
+        "address": "嘉義市西區世賢路一段685號",
+        "icon": "❄️",
+        "id": "loc-0187"
+      },
+      "geometry": {
+        "coordinates": [
+          120.428575,
+          23.489958
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.447089,
+          23.476556
+        ],
+        "type": "Point"
+      },
+      "type": "Feature",
+      "properties": {
+        "name": "嘉義市立黃賓紀念圖書館",
+        "cat": "cool",
+        "hours": "週二至週日 09:00－17:00\n週一、國定假日及選舉日休館",
+        "status": "active",
+        "id": "loc-0188",
+        "address": "嘉義市西區延平街328號",
+        "icon": "❄️"
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.440737,
+          23.476792
+        ]
+      },
+      "properties": {
+        "id": "loc-0189",
+        "name": "嘉義市立美術館",
+        "status": "active",
+        "hours": "週二至週日 09:00－17:00\n週一休館",
+        "address": "嘉義市西區廣寧街101號",
+        "icon": "❄️",
+        "cat": "cool"
+      },
+      "type": "Feature"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.45172,
+          23.487162
+        ]
+      },
+      "properties": {
+        "id": "loc-0190",
+        "address": "嘉義市東區忠孝路275-1號",
+        "cat": "cool",
+        "icon": "❄️",
+        "status": "active",
+        "name": "嘉義市立博物館",
+        "hours": "週二至週日 09:00－17:00\n週一休館"
+      }
+    },
+    {
+      "properties": {
+        "address": "嘉義市東區公明路236號",
+        "name": "嘉義文學館：東門町 1923",
+        "id": "loc-0191",
+        "status": "active",
+        "cat": "cool",
+        "hours": "週二至週日 09:00－18:00\n週一、清明節、端午節、中秋節休館",
+        "icon": "❄️"
+      },
+      "geometry": {
+        "coordinates": [
+          120.455472,
+          23.480267
+        ],
+        "type": "Point"
+      },
+      "type": "Feature"
+    },
+    {
+      "properties": {
+        "id": "loc-0192",
+        "icon": "❄️",
+        "cat": "cool",
+        "status": "active",
+        "name": "嘉義市東區區公所",
+        "address": "嘉義市東區吳鳳北路184號",
+        "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.45346,
+          23.478868
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.463436,
+          23.483054
+        ]
+      },
+      "properties": {
+        "name": "嘉義市東區公園聯合里辦公處",
+        "status": "active",
+        "id": "loc-0193",
+        "cat": "cool",
+        "address": "嘉義市東區啟明路264號2樓",
+        "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館",
+        "icon": "❄️"
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.460883,
+          23.485851
+        ]
+      },
+      "type": "Feature",
+      "properties": {
+        "name": "嘉義市東區東南門、北門聯合里辦公處",
+        "id": "loc-0194",
+        "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館",
+        "cat": "cool",
+        "status": "active",
+        "icon": "❄️",
+        "address": "嘉義市東區新生路304號"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "loc-0195",
+        "name": "嘉義市東區新南聯合里辦公處",
+        "address": "嘉義市東區吳鳳南路75號",
+        "cat": "cool",
+        "status": "active",
+        "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館",
+        "icon": "❄️"
+      },
+      "geometry": {
+        "coordinates": [
+          120.454334,
+          23.471883
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          120.435553,
+          23.464359
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "address": "嘉義市西區錦州二街28號",
+        "icon": "❄️",
+        "cat": "cool",
+        "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館",
+        "name": "嘉義市西區區公所",
+        "id": "loc-0196",
+        "status": "active"
+      }
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.435553,
+          23.464359
+        ],
+        "type": "Point"
+      },
+      "type": "Feature",
+      "properties": {
+        "status": "active",
+        "icon": "❄️",
+        "address": "嘉義市西區錦州二街28號2F",
+        "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館",
+        "cat": "cool",
+        "id": "loc-0197",
+        "name": "嘉義市西區八掌聯合里辦公處"
+      }
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.435985,
+          23.490745
+        ],
+        "type": "Point"
+      },
+      "type": "Feature",
+      "properties": {
+        "cat": "cool",
+        "address": "嘉義市西區通化四街25號",
+        "icon": "❄️",
+        "name": "嘉義市西區北鎮聯合里辦公處",
+        "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館",
+        "status": "active",
+        "id": "loc-0198"
+      }
+    },
+    {
+      "properties": {
+        "address": "嘉義市西區林森西路364號",
+        "id": "loc-0199",
+        "name": "嘉義市西區長榮、北興鎮聯合里辦公處",
+        "status": "active",
+        "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館",
+        "icon": "❄️",
+        "cat": "cool"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.444633,
+          23.48269
+        ]
+      },
+      "type": "Feature"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.437385,
+          23.474777
+        ]
+      },
+      "properties": {
+        "id": "loc-0200",
+        "cat": "cool",
+        "icon": "❄️",
+        "status": "active",
+        "name": "嘉義市西區竹園聯合里辦公處",
+        "address": "嘉義市西區民族路933號",
+        "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館"
+      }
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.453464,
+          23.47863
+        ],
+        "type": "Point"
+      },
+      "type": "Feature",
+      "properties": {
+        "icon": "❄️",
+        "cat": "cool",
+        "id": "loc-0201",
+        "name": "嘉義市東區戶政事務所",
+        "address": "嘉義市東區吳鳳北路184號",
+        "status": "active",
+        "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館"
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.435503,
+          23.46437
+        ]
+      },
+      "properties": {
+        "address": "嘉義市西區錦州二街28號",
+        "status": "active",
+        "cat": "cool",
+        "icon": "❄️",
+        "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館",
+        "name": "嘉義市西區戶政事務所",
+        "id": "loc-0202"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.401164,
+          23.480203
+        ]
+      },
+      "type": "Feature",
+      "properties": {
+        "name": "大溪厝水環境教育園區",
+        "id": "loc-0203",
+        "status": "active",
+        "cat": "cool",
+        "address": "嘉義市西區大溪路一帶（何庄段1地號）",
+        "hours": "24H",
+        "icon": "❄️"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          120.462748,
+          23.471815
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "icon": "❄️",
+        "id": "loc-0204",
+        "hours": "週一至週日 06:00－22:00",
+        "cat": "cool",
+        "name": "嘉義市國民運動中心",
+        "status": "active",
+        "address": "嘉義市東區彌陀路327巷15號"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          120.415359,
+          23.464376
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "status": "active",
+        "name": "嘉義市西區全民運動館",
+        "id": "loc-0205",
+        "icon": "❄️",
+        "hours": "週一至週日 06:00－22:00",
+        "address": "嘉義市西區大福路230號",
+        "cat": "cool"
+      }
+    },
+    {
+      "properties": {
+        "address": "嘉義市西區德安路6號",
+        "cat": "cool",
+        "name": "嘉義市婦女福利服務中心",
+        "status": "active",
+        "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館",
+        "id": "loc-0206",
+        "icon": "❄️"
+      },
+      "geometry": {
+        "coordinates": [
+          120.433196,
+          23.484153
+        ],
+        "type": "Point"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.462478,
+          23.47739
+        ],
+        "type": "Point"
+      },
+      "type": "Feature",
+      "properties": {
+        "id": "loc-0207",
+        "status": "active",
+        "name": "嘉義市彩齡夢享館",
+        "hours": "週一、三、四、六 08:30－20:00\n週二、五 10:00－20:00\n週日休館",
+        "cat": "cool",
+        "address": "嘉義市東區啟明路58號2樓",
+        "icon": "❄️"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "loc-0208",
+        "name": "嘉義市身心障礙福利服務中心",
+        "icon": "❄️",
+        "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館",
+        "status": "active",
+        "cat": "cool",
+        "address": "嘉義市西區錦州二街36號"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.435248,
+          23.465035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.463748,
+          23.475699
+        ]
+      },
+      "properties": {
+        "id": "loc-0209",
+        "status": "active",
+        "icon": "❄️",
+        "cat": "cool",
+        "hours": "週一至週五 08:00－17:00\n週六、週日休館",
+        "name": "嘉義市長青綜合服務中心(長青園)",
+        "address": "嘉義市東區公義路1號"
+      }
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.433417,
+          23.484379
+        ],
+        "type": "Point"
+      },
+      "type": "Feature",
+      "properties": {
+        "address": "嘉義市西區友愛路241號",
+        "status": "active",
+        "name": "嘉義市橘世代生涯發展中心",
+        "hours": "週一至週五 08:00－17:00\n週六、週日休館",
+        "cat": "cool",
+        "icon": "❄️",
+        "id": "loc-0210"
+      }
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.428078,
+          23.472156
+        ],
+        "type": "Point"
+      },
+      "type": "Feature",
+      "properties": {
+        "cat": "cool",
+        "icon": "❄️",
+        "name": "嘉義市身心障礙綜合園區(再耕園)",
+        "address": "嘉義市西區玉康路160號",
+        "status": "active",
+        "hours": "週一至週日 08:00－22:00",
+        "id": "loc-0211"
+      }
+    },
+    {
+      "properties": {
+        "status": "active",
+        "name": "嘉義市新住民家庭服務中心",
+        "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館",
+        "address": "嘉義市西區德安路6號後棟4樓",
+        "cat": "cool",
+        "icon": "❄️",
+        "id": "loc-0212"
+      },
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          120.4329824,
+          23.4981303
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.460716,
+          23.470194
+        ]
+      },
+      "type": "Feature",
+      "properties": {
+        "icon": "❄️",
+        "id": "loc-0213",
+        "address": "嘉義市東區興業東路555號",
+        "hours": "週一至週日 08:30－12:00、13:30－17:30",
+        "name": "嘉義市東區社會、兒童福利服務中心",
+        "cat": "cool",
+        "status": "active"
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.447464,
+          23.481073
+        ]
+      },
+      "properties": {
+        "cat": "cool",
+        "name": "嘉義市西區社會福利服務中心",
+        "status": "active",
+        "address": "嘉義市西區忠義街158-1號",
+        "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館",
+        "id": "loc-0214",
+        "icon": "❄️"
+      },
+      "type": "Feature"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.461768,
+          23.474678
+        ]
+      },
+      "properties": {
+        "cat": "cool",
+        "name": "嘉義市青少年福利服務中心",
+        "id": "loc-0215",
+        "hours": "週二至週六 09:00－21:00\n週日 09:00－17:30\n週一休館",
+        "status": "active",
+        "icon": "❄️",
+        "address": "嘉義市東區體育路10號"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館",
+        "address": "嘉義市東區中山路199號",
+        "name": "嘉義市政府",
+        "status": "active",
+        "cat": "cool",
+        "icon": "❄️",
+        "id": "loc-0216"
+      },
+      "geometry": {
+        "coordinates": [
+          120.453596,
+          23.48125
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.452337,
+          23.487285
+        ]
+      },
+      "type": "Feature",
+      "properties": {
+        "id": "loc-0217",
+        "icon": "❄️",
+        "address": "嘉義市東區忠孝路275號",
+        "status": "active",
+        "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館",
+        "name": "嘉義市政府文化局",
+        "cat": "cool"
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.431072,
+          23.479976
+        ]
+      },
+      "properties": {
+        "icon": "❄️",
+        "status": "active",
+        "id": "loc-0218",
+        "address": "嘉義市西區德明路1號",
+        "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館",
+        "name": "嘉義市政府衛生局",
+        "cat": "cool"
+      },
+      "type": "Feature"
+    },
+    {
+      "properties": {
+        "status": "active",
+        "icon": "❄️",
+        "id": "loc-0219",
+        "cat": "cool",
+        "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館",
+        "name": "嘉義市政府環境保護局",
+        "address": "嘉義市東區吳鳳北路184號5樓"
+      },
+      "geometry": {
+        "coordinates": [
+          120.453525,
+          23.478708
+        ],
+        "type": "Point"
+      },
+      "type": "Feature"
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          120.454208,
+          23.481732
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "cat": "cool",
+        "name": "嘉義市政府財政稅務局",
+        "address": "嘉義市東區中山路154號",
+        "id": "loc-0220",
+        "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館",
+        "status": "active",
+        "icon": "❄️"
+      }
+    },
+    {
+      "properties": {
+        "icon": "❄️",
+        "id": "loc-0221",
+        "status": "active",
+        "address": "嘉義市西區國華街245號8樓（西市場大樓8F）",
+        "cat": "cool",
+        "name": "嘉義市地政事務所",
+        "hours": "週一至週五 08:00－12:00、13:30－17:30\n週六、週日及國定假日休館"
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.448097,
+          23.479239
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.477192,
+          23.46864
+        ]
+      },
+      "properties": {
+        "id": "loc-0222",
+        "name": "蘭潭風景區-三信亭",
+        "address": "嘉義市東區蘭潭環潭道路",
+        "icon": "❄️",
+        "hours": "24H",
+        "status": "active",
+        "cat": "cool"
+      }
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.484804,
+          23.477655
+        ],
+        "type": "Point"
+      },
+      "type": "Feature",
+      "properties": {
+        "cat": "cool",
+        "icon": "❄️",
+        "address": "嘉義市東區蘭潭環潭道路",
+        "hours": "24H",
+        "status": "active",
+        "name": "蘭潭風景區-姊妹亭",
+        "id": "loc-0223"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cat": "cool",
+        "name": "蘭潭風景區-根公園",
+        "id": "loc-0224",
+        "hours": "24H",
+        "status": "active",
+        "address": "嘉義市東區小雅路與蘭潭環潭道路一帶",
+        "icon": "❄️"
+      },
+      "geometry": {
+        "coordinates": [
+          120.4829068,
+          23.4698145
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.458577,
+          23.497026
+        ]
+      },
+      "properties": {
+        "status": "active",
+        "name": "頂庄自行車步道",
+        "id": "loc-0225",
+        "icon": "❄️",
+        "hours": "24H",
+        "address": "嘉義市東區義教街與台林街一帶（頂庄里）",
+        "cat": "cool"
+      },
+      "type": "Feature"
+    },
+    {
+      "properties": {
+        "status": "active",
+        "name": "何庄 733 步道",
+        "cat": "cool",
+        "id": "loc-0226",
+        "address": "嘉義市西區育人路733巷旁",
+        "hours": "24H",
+        "icon": "❄️"
+      },
+      "geometry": {
+        "coordinates": [
+          120.405133,
+          23.472139
+        ],
+        "type": "Point"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.447064,
+          23.461955
+        ],
+        "type": "Point"
+      },
+      "type": "Feature",
+      "properties": {
+        "name": "嘉油鐵馬道",
+        "id": "loc-0227",
+        "hours": "24H",
+        "icon": "❄️",
+        "status": "active",
+        "address": "嘉義市西區世賢路四段至紅瓦里一帶",
+        "cat": "cool"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23,
+          23
+        ]
+      },
+      "properties": {
+        "address": "",
+        "status": "active",
+        "name": "wdxsxw",
+        "id": "loc-mxvnm5e1",
+        "description": "",
+        "hours": "",
+        "icon": "📍",
+        "cat": "cool"
+      }
+    }
+  ],
+  "type": "FeatureCollection",
+  "_readme": {
+    "cat 分類對照": {
+      "convenience": "便利商店（7-ELEVEN / 全家）",
+      "cool": "涼適場所（環保局認定）",
+      "culture": "文化場館（圖書館、美術館等）"
+    },
+    "icon 建議": {
+      "culture": "📖 📚 🏛️ 🎨 🌲 🏠 📜",
+      "department": "🏢",
+      "convenience": "🏪",
+      "cool": "❄️"
+    },
+    "說明": "嘉義涼夏地圖 — 地點資料檔",
+    "hours 換行": "用 \\n 換行，例如：\"週二至週日 09:00－17:00\\n週一休館\"",
+    "更新方式": "直接在 features 陣列中新增/刪除/修改地點物件即可，不需要動 index.html",
+    "coordinates 格式": "[經度, 緯度]  ← 注意：先經度、再緯度（GeoJSON 標準）"
+  }
 }
