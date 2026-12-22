@@ -984,12 +984,10 @@ const MAP_ZOOM = 13;
 const PLACES_URL = './places.json';
 
 /* ══════════════════════════════════════════════
-   DYNAMIC CATEGORY BUTTONS
-   The Data Manager saves categories in localStorage.
-   The map reads the same list and shows every category
-   here automatically, including newly created ones.
+   CATEGORY BUTTONS
+   Public map categories are derived from the built-in
+   categories and the published places.json dataset.
    ══════════════════════════════════════════════ */
-const CAT_KEY = 'cool_map_categories_v1';
 
 const CATEGORY_UI = {
     culture:     { icon: '🏛️', label: '文化場館' },
@@ -1006,23 +1004,10 @@ const DEFAULT_CATEGORY_LIST = [
 ];
 
 function getMapCategories() {
-    let categories = [];
+    const categories = DEFAULT_CATEGORY_LIST.map(c => ({ ...c }));
 
-    try {
-        const saved = JSON.parse(localStorage.getItem(CAT_KEY) || 'null');
-        if (Array.isArray(saved)) categories = saved.slice();
-    } catch (e) {}
-
-    // Always keep the four built-in categories.
-    DEFAULT_CATEGORY_LIST.forEach(def => {
-        if (!categories.some(c => c && c.value === def.value)) {
-            categories.push(def);
-        }
-    });
-
-    // Also recover categories directly from location data if needed.
     if (PLACES && Array.isArray(PLACES.features)) {
-        const existing = new Set(categories.map(c => c && c.value));
+        const existing = new Set(categories.map(c => c.value));
         PLACES.features.forEach(f => {
             const value = f?.properties?.cat;
             if (value && !existing.has(value)) {
@@ -1032,7 +1017,7 @@ function getMapCategories() {
         });
     }
 
-    return categories.filter(c => c && c.value && c.label);
+    return categories;
 }
 
 function renderCategoryChips() {
@@ -1064,14 +1049,6 @@ function escapeHtml(value) {
         '"': '&quot;'
     }[m]));
 }
-
-// If the Data Manager adds/deletes a category in another tab,
-// update the buttons immediately without refreshing the page.
-window.addEventListener('storage', event => {
-    if (event.key === CAT_KEY) renderCategoryChips();
-});
-
-
 
 /*
    IMPORTANT:
@@ -1167,112 +1144,11 @@ function normalizePlaces(data) {
 
 
 function loadSavedPlaces(data) {
-
-    try {
-
-        const saved =
-            localStorage.getItem(STORAGE_KEY);
-
-        if (saved) {
-
-            return normalizePlaces(
-                JSON.parse(saved)
-            );
-
-        }
-
-    } catch (e) {
-
-        console.warn(
-            'Saved location data could not be loaded:',
-            e
-        );
-
-    }
-
+    // The public map reads only the published places.json file.
+    // Staff edits are made through the separate secure Data Manager
+    // and become public after the updated file is published.
     return normalizePlaces(data);
 }
-
-
-/* ══════════════════════════════════════════════
-   DATA MANAGER → MAP SYNC
-   ══════════════════════════════════════════════ */
-
-function refreshMapFromSavedData() {
-
-    try {
-
-        const saved =
-            localStorage.getItem(STORAGE_KEY);
-
-        if (!saved) return;
-
-        /*
-           Avoid rebuilding all markers if the saved
-           dataset did not actually change.
-        */
-        if (
-            refreshMapFromSavedData.lastSaved ===
-            saved
-        ) {
-            return;
-        }
-
-        const updated =
-            normalizePlaces(
-                JSON.parse(saved)
-            );
-
-        PLACES = updated;
-
-        refreshMapFromSavedData.lastSaved =
-            saved;
-
-        drawMarkers();
-
-    } catch (e) {
-
-        console.warn(
-            'Could not refresh map from saved data:',
-            e
-        );
-
-    }
-
-}
-
-
-/*
-   If Data Manager is open in another tab,
-   browser storage event updates the map.
-*/
-
-window.addEventListener(
-    'storage',
-    function(event) {
-
-        if (
-            event.key === STORAGE_KEY &&
-            event.newValue
-        ) {
-
-            refreshMapFromSavedData();
-
-            showToast('✅ 地點資料已更新');
-
-        }
-
-    }
-);
-
-
-/*
-   The map is synchronized through the browser's
-   storage event. We intentionally do not poll
-   localStorage every second because that causes
-   unnecessary marker redraws and CPU usage.
-*/
-
 
 /* ══════════════════════════════════════════════
    EMBEDDED DATA FALLBACK
