@@ -345,7 +345,6 @@ let PLACES = null;
 let clusterGroup = null;
 let renderTimer = null;
 
-const STORAGE_KEY = 'cool_map_places_v1';
 const MAX_DETAIL_MARKERS = 3000;
 
 /* ── LOAD DATA ── */
@@ -359,43 +358,10 @@ function normalizePlaces(data) {
     return data;
 }
 
-function loadSavedPlaces(data) {
-    try {
-        const saved = localStorage.getItem(STORAGE_KEY);
-        if (saved) return normalizePlaces(JSON.parse(saved));
-    } catch (e) {
-        console.warn('Saved location data could not be loaded:', e);
-    }
-    return normalizePlaces(data);
-}
-
-function refreshMapFromSavedData() {
-    try {
-        const saved = localStorage.getItem(STORAGE_KEY);
-        if (!saved) return;
-        const updated = normalizePlaces(JSON.parse(saved));
-        PLACES = updated;
-        drawMarkers();
-    } catch (e) {
-        console.warn('Could not refresh map from saved data:', e);
-    }
-}
-
-// Keep the map synchronized with Data Manager changes in another tab/window.
-window.addEventListener('storage', (event) => {
-    if (event.key === STORAGE_KEY && event.newValue) {
-        refreshMapFromSavedData();
-    }
-});
-
-// Also check periodically so the prototype remains synchronized even when
-// browser storage events are not delivered as expected.
-setInterval(refreshMapFromSavedData, 1000);
-
 Promise.resolve(window.INITIAL_PLACES)
     .then(data => {
         if (!data || !Array.isArray(data.features)) throw new Error('Embedded location data is invalid');
-        PLACES = loadSavedPlaces(data);
+        PLACES = normalizePlaces(data);
         initMap();
     })
     .catch(err => {
@@ -605,19 +571,6 @@ function drawMarkers() {
 
     map.addLayer(clusterGroup);
 }
-
-/* ── DATA MANAGER SYNC ── */
-window.addEventListener('storage', e => {
-    if (e.key !== STORAGE_KEY || !e.newValue) return;
-    try {
-        PLACES = normalizePlaces(JSON.parse(e.newValue));
-        drawMarkers();
-        showToast('✅ 地點資料已更新');
-    } catch (err) {
-        console.warn('Could not sync location data:', err);
-    }
-});
-
 
 /* ── FILTER ── */
 function filterCat(el, cat) {
