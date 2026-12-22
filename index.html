@@ -5578,13 +5578,9 @@ function initMap() {
         {
             attribution: '© OpenStreetMap',
             noWrap: true,
-            // IMPORTANT: only request tiles that can contribute to Chiayi.
-            // This prevents the browser from downloading Taiwan/world tiles
-            // while the user zooms and reduces blank/grey loading areas.
-            bounds: L.latLngBounds(
-                [CHIAYI_VIEW.south, CHIAYI_VIEW.west],
-                [CHIAYI_VIEW.north, CHIAYI_VIEW.east]
-            ),
+            // Do not clip tile requests to the Chiayi boundary rectangle.
+            // Leaflet must load tiles across the full visible screen; the
+            // Chiayi mask and initial view keep the experience focused locally.
             keepBuffer: 1,
             updateWhenIdle: true,
             updateWhenZooming: false,
@@ -5629,6 +5625,23 @@ function initMap() {
 
 
     drawMarkers();
+
+    // Ensure the map uses the complete viewport on desktop and mobile.
+    // This is a layout refresh only; it does not reload location data.
+    requestAnimationFrame(() => {
+        map.invalidateSize({ pan: false });
+        requestAnimationFrame(() => map.invalidateSize({ pan: false }));
+    });
+
+    window.addEventListener('resize', () => {
+        if (map) map.invalidateSize({ pan: false });
+    }, { passive: true });
+
+    window.addEventListener('orientationchange', () => {
+        setTimeout(() => {
+            if (map) map.invalidateSize({ pan: false });
+        }, 180);
+    }, { passive: true });
 
 
     map.on(
