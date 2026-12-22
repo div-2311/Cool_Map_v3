@@ -1053,15 +1053,9 @@ function escapeHtml(value) {
 /*
    IMPORTANT:
 
-   This is the visual Chiayi area.
-
-   We DO NOT use minZoom here.
-
-   That means the user can continuously zoom out.
-
-   When zooming out:
-   Chiayi becomes smaller,
-   while everything outside Chiayi stays covered.
+   This is the initial Chiayi focus area.
+   The basemap fills the screen; map maxBounds keeps panning
+   around Chiayi and its immediate surroundings.
 */
 
 const CHIAYI_VIEW = {
@@ -5531,13 +5525,14 @@ function initMap() {
         'map',
         {
             zoomControl: false,
-
             attributionControl: false,
-
-            /*
-               Allow zooming out.
-               We intentionally do NOT set minZoom.
-            */
+            // Keep navigation focused on Chiayi and its immediate surroundings.
+            // The map itself remains full-screen; no blank mask is drawn outside the city.
+            maxBounds: [
+                [23.34, 120.28],
+                [23.63, 120.63]
+            ],
+            maxBoundsViscosity: 0.85
         }
     );
 
@@ -5589,21 +5584,8 @@ function initMap() {
     ).addTo(map);
 
 
-    /* ══════════════════════════════════════════
-       CHIAYI OUTSIDE-AREA MASK
-       ══════════════════════════════════════════ */
-
-    map.createPane('chiayiMaskPane');
-
-    map.getPane(
-        'chiayiMaskPane'
-    ).style.zIndex = 350;
-
-    /*
-       Draw only the mask needed for the current
-       viewport. No world-sized polygon is created.
-    */
-    updateChiayiMask();
+    // No outside-area overlay: Leaflet tiles fill the entire viewport.
+    // maxBounds above keeps users focused on Chiayi without blank side panels.
 
 
     /* ══════════════════════════════════════════
@@ -5647,7 +5629,6 @@ function initMap() {
     map.on(
         'moveend zoomend',
         function() {
-            updateChiayiMask();
             scheduleMarkerRedraw();
         }
     );
@@ -5690,71 +5671,8 @@ function initMap() {
    ══════════════════════════════════════════════ */
 
 function updateChiayiMask() {
-
-    if (!map) return;
-
-    // Remove previous mask before drawing the new lightweight one.
-    if (maskLayer) {
-        map.removeLayer(maskLayer);
-        maskLayer = null;
-    }
-
-    const view = map.getBounds().pad(0.02);
-    const c = L.latLngBounds(
-        [CHIAYI_VIEW.south, CHIAYI_VIEW.west],
-        [CHIAYI_VIEW.north, CHIAYI_VIEW.east]
-    );
-
-    // Four simple rectangles are more reliable than a polygon-with-hole
-    // and do not create the large grey/tile artifacts seen before.
-    const style = {
-        stroke: false,
-        fill: true,
-        fillColor: '#F0F9FF',
-        fillOpacity: 1,
-        interactive: false,
-        pane: 'chiayiMaskPane'
-    };
-
-    const layers = [];
-
-    // If Chiayi is not currently visible, cover the whole viewport.
-    if (!view.intersects(c)) {
-        layers.push(L.rectangle(view, style));
-    } else {
-        // Top
-        if (view.getNorth() > c.getNorth()) {
-            layers.push(L.rectangle(
-                [[c.getNorth(), view.getWest()], [view.getNorth(), view.getEast()]],
-                style
-            ));
-        }
-        // Bottom
-        if (view.getSouth() < c.getSouth()) {
-            layers.push(L.rectangle(
-                [[view.getSouth(), view.getWest()], [c.getSouth(), view.getEast()]],
-                style
-            ));
-        }
-        // Left
-        if (view.getWest() < c.getWest()) {
-            layers.push(L.rectangle(
-                [[Math.max(view.getSouth(), c.getSouth()), view.getWest()],
-                 [Math.min(view.getNorth(), c.getNorth()), c.getWest()]],
-                style
-            ));
-        }
-        // Right
-        if (view.getEast() > c.getEast()) {
-            layers.push(L.rectangle(
-                [[Math.max(view.getSouth(), c.getSouth()), c.getEast()],
-                 [Math.min(view.getNorth(), c.getNorth()), view.getEast()]],
-                style
-            ));
-        }
-    }
-
-    maskLayer = L.layerGroup(layers).addTo(map);
+    // Intentionally disabled: the basemap must fill the full viewport.
+    // Chiayi focus is maintained by the initial bounds and map maxBounds.
 }
 
 
